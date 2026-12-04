@@ -1,0 +1,2545 @@
+{
+  "challenges": [
+    {
+      "id": "grande-muraille-verte--fragments",
+      "archiveId": "grande-muraille-verte",
+      "sourceArchiveIds": [
+        "grande-muraille-verte"
+      ],
+      "type": "fragments",
+      "prompt": "Un fragment de la mémoire de la Grande Muraille Verte s’est effacé. Replace les morceaux manquants pour reconstituer son histoire.",
+      "hint": "Le musée précise que ce n’est pas un simple mur d’arbres. Pour le chiffre, pense à l’objectif affiché pour 2030.",
+      "explanation": "Mémoire reconstituée. La Grande Muraille Verte n’est pas un simple mur d’arbres : c’est une mosaïque de pratiques de restauration des terres, adaptées à chaque territoire. L’objectif affiché est de restaurer 100 millions d’hectares d’ici 2030. Ces éléments sont des faits sourcés (CNULCD). L’objectif est ambitieux : l’atteindre reste un immense défi.",
+      "segments": [
+        {
+          "kind": "text",
+          "text": "La désertification menace la sécurité alimentaire de millions de personnes. Lancée en 2007, l’initiative est conçue comme "
+        },
+        {
+          "kind": "blank",
+          "id": "vision"
+        },
+        {
+          "kind": "text",
+          "text": ". Elle repose sur une "
+        },
+        {
+          "kind": "blank",
+          "id": "methode"
+        },
+        {
+          "kind": "text",
+          "text": " entre les États africains participants. L’objectif affiché est de restaurer "
+        },
+        {
+          "kind": "blank",
+          "id": "objectif"
+        },
+        {
+          "kind": "text",
+          "text": " d’ici 2030."
+        }
+      ],
+      "fragments": [
+        {
+          "id": "f-isolee",
+          "text": "action isolée de chaque pays"
+        },
+        {
+          "id": "f-mur",
+          "text": "un mur continu d’arbres"
+        },
+        {
+          "id": "f-100",
+          "text": "100 millions d’hectares de terres dégradées"
+        },
+        {
+          "id": "f-coordonnee",
+          "text": "mise en œuvre coordonnée"
+        },
+        {
+          "id": "f-million",
+          "text": "un million d’hectares de forêt"
+        },
+        {
+          "id": "f-mosaique",
+          "text": "une mosaïque de pratiques de restauration des terres, adaptées à chaque territoire"
+        }
+      ],
+      "solution": {
+        "vision": "f-mosaique",
+        "methode": "f-coordonnee",
+        "objectif": "f-100"
+      }
+    },
+    {
+      "id": "cadre-kunming-montreal--fact-or-fiction",
+      "archiveId": "cadre-kunming-montreal",
+      "sourceArchiveIds": [
+        "cadre-kunming-montreal",
+        "canopee-sahelienne",
+        "grande-muraille-verte"
+      ],
+      "type": "fact-or-fiction",
+      "prompt": "Dans la salle Planète & Biodiversité, des affirmations se sont mélangées. Pour chacune, dis s’il s’agit d’un fait sourcé ou d’une fiction du musée.",
+      "hint": "Une affirmation qui décrit un futur imaginé est une fiction du musée. Pour les faits, cherche ce que la Convention sur la diversité biologique et l’IPBES ont publié.",
+      "explanation": "Bien classé. Trois affirmations sont des faits sourcés (CBD et IPBES). Les deux autres viennent du scénario imaginé de la Canopée sahélienne : c’est une fiction du musée, un futur possible et non un résultat mesuré. Savoir les distinguer, c’est garder l’esprit critique.",
+      "statements": [
+        {
+          "id": "s-fiction-capteurs",
+          "text": "En 2041, des capteurs d’humidité open source fabriqués localement signalent en temps réel les parcelles en stress hydrique.",
+          "verdict": "fiction",
+          "explanation": "Fiction du musée : ces capteurs appartiennent au scénario imaginé de la Canopée sahélienne (2041)."
+        },
+        {
+          "id": "s-cadre",
+          "text": "En décembre 2022, les Parties à la Convention sur la diversité biologique adoptent un cadre mondial à la COP15.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : le cadre de Kunming-Montréal est décrit par la Convention sur la diversité biologique (CBD)."
+        },
+        {
+          "id": "s-cibles",
+          "text": "Le cadre fixe 23 cibles pour 2030, dont l’objectif 30x30.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : 23 cibles pour 2030, dont 30x30, selon la CBD."
+        },
+        {
+          "id": "s-fiction-donnees",
+          "text": "Un corridor écologique continu, suivi par des capteurs citoyens, relie Kaédi à Niamey.",
+          "verdict": "fiction",
+          "explanation": "Fiction du musée : ce corridor appartient au scénario imaginé de la Canopée sahélienne. Aujourd’hui, la Grande Muraille Verte est une mosaïque de pratiques de restauration, pas un corridor continu."
+        },
+        {
+          "id": "s-ipbes",
+          "text": "Selon l’IPBES (2019), environ un million d’espèces sont menacées d’extinction.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : c’est le constat de l’IPBES publié en 2019."
+        }
+      ]
+    },
+    {
+      "id": "canopee-sahelienne--decision",
+      "archiveId": "canopee-sahelienne",
+      "sourceArchiveIds": [
+        "canopee-sahelienne"
+      ],
+      "type": "decision",
+      "prompt": "Scénario imaginé, fiction du musée : en 2041, des capteurs signalent les arbres en stress hydrique. Une école du corridor doit décider comment partager ces données. Que choisis-tu, et pourquoi ?",
+      "hint": "Plusieurs choix se défendent. Demande-toi qui profite de l’information, et qui pourrait en subir les conséquences.",
+      "explanation": "Ici, il n’existe pas une seule bonne réponse : l’important est de dire ce que l’on gagne et ce que l’on risque quand on partage, ou non, une information. Rappel : la Canopée sahélienne est une fiction du musée.",
+      "criteria": [
+        {
+          "id": "cooperer",
+          "text": "Coopérer entre pays"
+        },
+        {
+          "id": "respecter",
+          "text": "Respecter les familles gardiennes"
+        },
+        {
+          "id": "agir-vite",
+          "text": "Agir vite sur le terrain"
+        }
+      ],
+      "options": [
+        {
+          "id": "o-secret",
+          "text": "Garder les données secrètes, pour que personne ne puisse les mal utiliser.",
+          "defensible": false,
+          "strengths": [],
+          "tradeoff": "Sans partage, personne ne peut vérifier les données ni coordonner l’action. Cela va à l’encontre des données ouvertes du scénario."
+        },
+        {
+          "id": "o-ouvert",
+          "text": "Publier les données en accès ouvert, pour tous les pays du Sahel.",
+          "defensible": true,
+          "strengths": [
+            "cooperer"
+          ],
+          "tradeoff": "Les données ouvertes facilitent la coopération et le suivi, mais il faut veiller à protéger les familles gardiennes."
+        },
+        {
+          "id": "o-local",
+          "text": "Envoyer les alertes seulement aux familles gardiennes, sans publier les données.",
+          "defensible": true,
+          "strengths": [
+            "respecter",
+            "agir-vite"
+          ],
+          "tradeoff": "Les familles agissent vite et gardent la maîtrise de l’information, mais les autres pays ne peuvent pas apprendre de ces données."
+        }
+      ]
+    },
+    {
+      "id": "accord-de-paris--timeline",
+      "archiveId": "accord-de-paris",
+      "sourceArchiveIds": [
+        "accord-de-paris",
+        "ignition-fusion",
+        "hydrogene-nouakchott"
+      ],
+      "type": "timeline",
+      "prompt": "Trois jalons de la salle Énergie & Climat sont tombés en désordre. Remets-les du plus ancien au plus lointain. L’un d’eux est une fiction du musée.",
+      "hint": "Repère d’abord la fiction : elle se situe dans le futur. Pour les deux faits, rappelle-toi dans quel ordre ont eu lieu une conférence diplomatique sur le climat et une expérience de fusion à Livermore.",
+      "explanation": "Dans l’ordre : l’Accord de Paris (2015), l’ignition de la fusion (2022), puis le port d’hydrogène de Nouakchott (2039), un futur possible imaginé par le musée. Le musée les réunit dans la salle Énergie & Climat, mais ce sont des relations plausibles, pas des causalités établies.",
+      "events": [
+        {
+          "id": "e-hydrogene",
+          "text": "Le port d’hydrogène vert de Nouakchott (fiction)",
+          "year": 2039,
+          "status": "fiction",
+          "ref": "hydrogene-nouakchott"
+        },
+        {
+          "id": "e-paris",
+          "text": "L’adoption de l’Accord de Paris",
+          "year": 2015,
+          "status": "historique",
+          "ref": "accord-de-paris"
+        },
+        {
+          "id": "e-fusion",
+          "text": "L’ignition de la fusion",
+          "year": 2022,
+          "status": "historique",
+          "ref": "ignition-fusion"
+        }
+      ]
+    },
+    {
+      "id": "ignition-fusion--innovation",
+      "archiveId": "ignition-fusion",
+      "sourceArchiveIds": [
+        "ignition-fusion"
+      ],
+      "type": "innovation",
+      "prompt": "Le 5 décembre 2022, à Livermore, une expérience de fusion franchit une étape inédite. Relie chaque élément de l’expérience à son rôle.",
+      "hint": "Deux énergies sont en jeu : l’une est délivrée à la cible, l’autre est produite par la fusion. Qu’est-ce qui rend ce résultat inédit ?",
+      "explanation": "Fait sourcé (LLNL) : 2,05 MJ d’énergie laser délivrés à la cible ont produit 3,15 MJ d’énergie de fusion, une première en laboratoire. Le musée y voit une preuve scientifique majeure, tout en rappelant que produire de l’électricité par fusion à l’échelle commerciale reste un défi considérable.",
+      "components": [
+        {
+          "id": "c-isotopes",
+          "text": "Les isotopes d’hydrogène de la capsule"
+        },
+        {
+          "id": "c-fusion",
+          "text": "3,15 MJ d’énergie de fusion"
+        },
+        {
+          "id": "c-laser",
+          "text": "Jusqu’à 192 faisceaux laser"
+        },
+        {
+          "id": "c-energie-laser",
+          "text": "2,05 MJ d’énergie laser"
+        }
+      ],
+      "roles": [
+        {
+          "id": "r-delivre",
+          "text": "sont délivrés à la cible"
+        },
+        {
+          "id": "r-electricite",
+          "text": "sont déjà convertis en électricité commerciale"
+        },
+        {
+          "id": "r-produit",
+          "text": "sont produits, soit plus que ce qui a été délivré à la cible"
+        },
+        {
+          "id": "r-comprimes",
+          "text": "sont comprimés jusqu’à la fusion"
+        },
+        {
+          "id": "r-cylindre",
+          "text": "sont tirés dans un petit cylindre creux d’environ un centimètre"
+        }
+      ],
+      "solution": {
+        "c-laser": "r-cylindre",
+        "c-isotopes": "r-comprimes",
+        "c-energie-laser": "r-delivre",
+        "c-fusion": "r-produit"
+      }
+    },
+    {
+      "id": "hydrogene-nouakchott--decision",
+      "archiveId": "hydrogene-nouakchott",
+      "sourceArchiveIds": [
+        "hydrogene-nouakchott"
+      ],
+      "type": "decision",
+      "prompt": "Scénario imaginé, fiction du musée : en 2039, un port d’hydrogène vert fonctionne à Nouakchott. Une coopérative énergétique doit décider de la part de la production à réserver aux habitant·es. Que choisis-tu, et pourquoi ?",
+      "hint": "Souviens-toi du problème de départ : des grands projets exportaient l’énergie sans toujours bénéficier aux populations locales.",
+      "explanation": "Dans ce scénario, le modèle imaginé réserve 30 % de la production aux foyers, écoles et dispensaires. Pourtant, d’autres partages se défendent, à condition de nommer ce que l’on gagne et ce que l’on risque. Rappel : le port d’hydrogène de Nouakchott est une fiction du musée.",
+      "criteria": [
+        {
+          "id": "equite",
+          "text": "Servir d’abord les habitant·es"
+        },
+        {
+          "id": "financement",
+          "text": "Financer le projet"
+        },
+        {
+          "id": "redevabilite",
+          "text": "Rendre des comptes"
+        }
+      ],
+      "options": [
+        {
+          "id": "o-tout-export",
+          "text": "Exporter toute la production, sans rien réserver au territoire.",
+          "defensible": false,
+          "strengths": [],
+          "tradeoff": "C’est exactement le problème que le scénario veut éviter : exporter l’énergie sans que les populations locales en bénéficient."
+        },
+        {
+          "id": "o-export-reinvestir",
+          "text": "Exporter d’abord, puis réinvestir une part des revenus dans l’accès local à l’électricité.",
+          "defensible": true,
+          "strengths": [
+            "financement",
+            "redevabilite"
+          ],
+          "tradeoff": "L’export peut financer le projet, mais l’accès local dépend d’une promesse tenue dans la durée : la coopérative doit rendre des comptes."
+        },
+        {
+          "id": "o-local-prioritaire",
+          "text": "Réserver d’abord une part aux foyers, aux écoles et aux dispensaires, puis exporter le reste.",
+          "defensible": true,
+          "strengths": [
+            "equite"
+          ],
+          "tradeoff": "Les habitant·es sont servis en priorité, mais il reste moins à exporter pour financer le projet."
+        }
+      ]
+    },
+    {
+      "id": "crispr--innovation",
+      "archiveId": "crispr",
+      "sourceArchiveIds": [
+        "crispr",
+        "vaccins-arnm"
+      ],
+      "type": "innovation",
+      "prompt": "En 2012, un mécanisme de défense des bactéries est reprogrammé pour couper l’ADN à un endroit choisi : c’est CRISPR-Cas9. Relie chaque acteur moléculaire à son rôle.",
+      "hint": "Imagine une paire de ciseaux guidée : qui indique l’endroit, qui coupe, et qui répare ensuite ?",
+      "explanation": "Fait sourcé : un ARN guide repère la séquence cible, la protéine Cas9 coupe l’ADN, puis la cellule répare la coupure, ce qui permet la modification. Les travaux d’Emmanuelle Charpentier et de Jennifer Doudna ont reçu le prix Nobel de chimie 2020. À ne pas confondre avec l’ARN messager des vaccins, qui est un autre mécanisme.",
+      "components": [
+        {
+          "id": "c-cellule",
+          "text": "La cellule"
+        },
+        {
+          "id": "c-guide",
+          "text": "L’ARN guide"
+        },
+        {
+          "id": "c-cas9",
+          "text": "La protéine Cas9"
+        }
+      ],
+      "roles": [
+        {
+          "id": "r-coupe",
+          "text": "coupe l’ADN"
+        },
+        {
+          "id": "r-instructions",
+          "text": "transmet aux cellules les instructions pour fabriquer une protéine du virus"
+        },
+        {
+          "id": "r-repere",
+          "text": "repère la séquence cible"
+        },
+        {
+          "id": "r-repare",
+          "text": "répare la coupure, ce qui permet la modification"
+        }
+      ],
+      "solution": {
+        "c-guide": "r-repere",
+        "c-cas9": "r-coupe",
+        "c-cellule": "r-repare"
+      }
+    },
+    {
+      "id": "vaccins-arnm--fragments",
+      "archiveId": "vaccins-arnm",
+      "sourceArchiveIds": [
+        "vaccins-arnm",
+        "crispr"
+      ],
+      "type": "fragments",
+      "prompt": "Dans la salle Santé & Médecine, le récit des vaccins à ARN messager a perdu quelques morceaux. Replace-les pour reconstituer l’histoire.",
+      "hint": "Pense au rôle de l’ARNm dans la cellule et à ce qu’il devient ensuite. Pour le prix, retiens que les deux chercheurs nommés ne sont pas ceux de CRISPR.",
+      "explanation": "Mémoire reconstituée. Fait sourcé (comité Nobel) : les travaux de Katalin Karikó et de Drew Weissman sur les modifications des bases nucléosidiques ont rendu l’ARNm utilisable comme vaccin. Ils ont reçu le prix Nobel de physiologie ou médecine 2023. Le prix Nobel de chimie 2020 récompense, lui, CRISPR-Cas9.",
+      "segments": [
+        {
+          "kind": "text",
+          "text": "Une pandémie mondiale exigeait un vaccin en un temps record. Les travaux de Katalin Karikó et de Drew Weissman sur "
+        },
+        {
+          "kind": "blank",
+          "id": "decouverte"
+        },
+        {
+          "kind": "text",
+          "text": " rendent l’ARNm utilisable comme vaccin. L’ARNm "
+        },
+        {
+          "kind": "blank",
+          "id": "instructions"
+        },
+        {
+          "kind": "text",
+          "text": ", et le système immunitaire apprend à la reconnaître. Ensuite, l’ARNm "
+        },
+        {
+          "kind": "blank",
+          "id": "devenir"
+        },
+        {
+          "kind": "text",
+          "text": ". Ces travaux ont reçu le "
+        },
+        {
+          "kind": "blank",
+          "id": "nobel"
+        },
+        {
+          "kind": "text",
+          "text": "."
+        }
+      ],
+      "fragments": [
+        {
+          "id": "f-nobel-chimie",
+          "text": "prix Nobel de chimie 2020"
+        },
+        {
+          "id": "f-degrade",
+          "text": "se dégrade naturellement"
+        },
+        {
+          "id": "f-bases",
+          "text": "les modifications des bases nucléosidiques"
+        },
+        {
+          "id": "f-toujours",
+          "text": "reste dans les cellules pour toujours"
+        },
+        {
+          "id": "f-nobel-medecine",
+          "text": "prix Nobel de physiologie ou médecine 2023"
+        },
+        {
+          "id": "f-transmet",
+          "text": "transmet aux cellules les instructions pour fabriquer une protéine du virus"
+        }
+      ],
+      "solution": {
+        "decouverte": "f-bases",
+        "instructions": "f-transmet",
+        "devenir": "f-degrade",
+        "nobel": "f-nobel-medecine"
+      }
+    },
+    {
+      "id": "vaccin-paludisme--decision",
+      "archiveId": "vaccin-paludisme",
+      "sourceArchiveIds": [
+        "vaccin-paludisme"
+      ],
+      "type": "decision",
+      "prompt": "Le 6 octobre 2021, l’OMS recommande le vaccin RTS,S pour les enfants des régions à transmission modérée à élevée. Exercice de réflexion, pas une consigne médicale : imagine une équipe de santé communautaire qui dispose de peu de doses. Que choisit-elle, et pourquoi ?",
+      "hint": "Souviens-toi de ce que dit la fiche : le vaccin vise certaines régions et s’utilise en complément des autres mesures de lutte contre le paludisme.",
+      "explanation": "Fait sourcé : l’OMS recommande le vaccin pour les régions à transmission modérée à élevée, en complément des autres mesures. Dans la situation imaginée, plusieurs choix se défendent, chacun avec un compromis. Ce n’est qu’un exercice de réflexion.",
+      "criteria": [
+        {
+          "id": "proteger",
+          "text": "Protéger d’abord les enfants les plus exposés"
+        },
+        {
+          "id": "simplicite",
+          "text": "Garder une organisation simple et équitable"
+        },
+        {
+          "id": "prevention",
+          "text": "Continuer les autres mesures de prévention"
+        }
+      ],
+      "options": [
+        {
+          "id": "o-remplacer",
+          "text": "Utiliser le vaccin à la place des autres mesures de prévention, pour simplifier.",
+          "defensible": false,
+          "strengths": [],
+          "tradeoff": "Selon l’OMS, le vaccin s’utilise en complément des autres mesures de lutte contre le paludisme : les remplacer fragiliserait la protection des enfants."
+        },
+        {
+          "id": "o-village",
+          "text": "Dans la zone recommandée, vacciner les enfants d’un village après l’autre, pour garder une organisation simple.",
+          "defensible": true,
+          "strengths": [
+            "simplicite"
+          ],
+          "tradeoff": "L’organisation est claire et équitable, mais le vaccin n’arrive pas d’abord là où le risque est le plus fort."
+        },
+        {
+          "id": "o-priorite",
+          "text": "Donner la priorité aux enfants des zones où le paludisme circule le plus, tout en poursuivant les autres mesures de prévention.",
+          "defensible": true,
+          "strengths": [
+            "proteger",
+            "prevention"
+          ],
+          "tradeoff": "Les enfants les plus exposés sont protégés en premier, mais d’autres familles attendent plus longtemps."
+        }
+      ]
+    },
+    {
+      "id": "diagnostic-universel--fact-or-fiction",
+      "archiveId": "diagnostic-universel",
+      "sourceArchiveIds": [
+        "diagnostic-universel",
+        "crispr",
+        "vaccins-arnm"
+      ],
+      "type": "fact-or-fiction",
+      "prompt": "Scénario imaginé, fiction du musée : le diagnostic universel de poche de 2044 n’existe pas. Ses voisines de la salle Santé & Médecine, elles, sont réelles. Pour chaque affirmation, dis s’il s’agit d’un fait sourcé ou d’une fiction du musée.",
+      "hint": "Le futur de 2044 est une fiction du musée. Pour les autres affirmations, demande-toi si une source officielle les confirme, comme le comité Nobel ou la FDA.",
+      "explanation": "Tri réussi. Dans le musée, le diagnostic de poche reste un futur possible, donc une fiction. L’approbation de Casgevy, le prix Nobel de chimie 2020 et les travaux sur l’ARNm sont des faits sourcés. La frontière entre les deux est toujours indiquée dans l’exposition.",
+      "statements": [
+        {
+          "id": "s-nobel",
+          "text": "Emmanuelle Charpentier et Jennifer Doudna ont reçu le prix Nobel de chimie 2020.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : ce prix Nobel figure dans la fiche de CRISPR-Cas9 et dans sa source (comité Nobel)."
+        },
+        {
+          "id": "s-puce",
+          "text": "Une puce en papier détecte 40 maladies à partir d’une goutte de sang, pour moins d’un euro.",
+          "verdict": "fiction",
+          "explanation": "Fiction du musée : c’est le scénario imaginé du diagnostic universel de poche (2044)."
+        },
+        {
+          "id": "s-casgevy",
+          "text": "En décembre 2023, la FDA américaine approuve Casgevy, la première thérapie fondée sur CRISPR/Cas9 autorisée aux États-Unis, pour certains patients atteints de drépanocytose.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : approbation annoncée par la FDA le 8 décembre 2023, pour des patients de 12 ans et plus."
+        },
+        {
+          "id": "s-telephone",
+          "text": "La caméra de n’importe quel téléphone suffit à lire les résultats de cette puce, qui sont ensuite partagés de façon chiffrée avec un soignant.",
+          "verdict": "fiction",
+          "explanation": "Fiction du musée : ce mécanisme appartient au scénario imaginé de 2044."
+        },
+        {
+          "id": "s-arnm",
+          "text": "Les travaux de Karikó et Weissman sur les modifications des bases nucléosidiques ont rendu l’ARNm utilisable comme vaccin.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : c’est la découverte décrite par le comité Nobel pour le prix 2023."
+        }
+      ]
+    },
+    {
+      "id": "m-pesa--timeline",
+      "archiveId": "m-pesa",
+      "sourceArchiveIds": [
+        "m-pesa",
+        "rgpd",
+        "cryptographie-post-quantique",
+        "bouclier-citoyen"
+      ],
+      "type": "timeline",
+      "prompt": "Le fil du temps de la salle Numérique & Cybersécurité s’est emmêlé. Remets ces quatre jalons du plus ancien au plus lointain. L’un d’eux est une fiction du musée.",
+      "hint": "Un seul jalon est dans le futur : c’est une fiction. Les trois faits sont donc antérieurs à elle. Cherche des repères : un service sur téléphone basique, un règlement européen, des standards contre la menace quantique.",
+      "explanation": "Dans l’ordre : M-Pesa (mars 2007), le RGPD (2016), les standards post-quantiques du NIST (2024), puis le Bouclier numérique citoyen (2040), un futur possible imaginé par le musée. On peut relier ces jalons par le thème de la confiance dans les services numériques, mais ce sont des relations plausibles, pas des causalités établies.",
+      "events": [
+        {
+          "id": "e-pq",
+          "text": "La publication des premiers standards de cryptographie post-quantique",
+          "year": 2024,
+          "status": "historique",
+          "ref": "cryptographie-post-quantique"
+        },
+        {
+          "id": "e-bouclier",
+          "text": "Le Bouclier numérique citoyen (fiction)",
+          "year": 2040,
+          "status": "fiction",
+          "ref": "bouclier-citoyen"
+        },
+        {
+          "id": "e-mpesa",
+          "text": "Le lancement de M-Pesa",
+          "year": 2007,
+          "status": "historique",
+          "ref": "m-pesa"
+        },
+        {
+          "id": "e-rgpd",
+          "text": "L’adoption du RGPD",
+          "year": 2016,
+          "status": "historique",
+          "ref": "rgpd"
+        }
+      ]
+    },
+    {
+      "id": "rgpd--fact-or-fiction",
+      "archiveId": "rgpd",
+      "sourceArchiveIds": [
+        "rgpd",
+        "bouclier-citoyen"
+      ],
+      "type": "fact-or-fiction",
+      "prompt": "Dans la salle Numérique & Cybersécurité, des affirmations sur les données personnelles se sont mélangées. Pour chacune, dis s’il s’agit d’un fait sourcé ou d’une fiction du musée.",
+      "hint": "Les dates, les droits et les montants viennent de la fiche du RGPD. Une affirmation qui décrit le futur est une fiction du musée.",
+      "explanation": "Bonne lecture des sources. Trois éléments sont des faits sourcés (CNIL). L’identité numérique souveraine de 2040 est le scénario imaginé du Bouclier numérique citoyen : une fiction du musée, pas une prévision.",
+      "statements": [
+        {
+          "id": "s-identite",
+          "text": "En 2040, chaque personne dispose d’une identité numérique souveraine qu’elle contrôle entièrement.",
+          "verdict": "fiction",
+          "explanation": "Fiction du musée : c’est le scénario imaginé du Bouclier numérique citoyen (2040)."
+        },
+        {
+          "id": "s-date",
+          "text": "Le RGPD est un règlement du 27 avril 2016, applicable depuis le 25 mai 2018.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : ces dates figurent dans le texte du RGPD présenté par la CNIL."
+        },
+        {
+          "id": "s-droits",
+          "text": "Il renforce les droits des personnes, dont un droit d’accès et un droit d’effacement de leurs données.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : droits d’accès, d’effacement et à la portabilité, selon la CNIL."
+        },
+        {
+          "id": "s-age",
+          "text": "En 2040, prouver son âge ne révèle plus sa date de naissance.",
+          "verdict": "fiction",
+          "explanation": "Fiction du musée : cet exemple vient du scénario imaginé du Bouclier numérique citoyen."
+        },
+        {
+          "id": "s-amendes",
+          "text": "Les amendes peuvent atteindre 20 millions d’euros ou 4 % du chiffre d’affaires annuel mondial.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : ce plafond d’amendes est indiqué par la CNIL."
+        }
+      ]
+    },
+    {
+      "id": "cryptographie-post-quantique--innovation",
+      "archiveId": "cryptographie-post-quantique",
+      "sourceArchiveIds": [
+        "cryptographie-post-quantique",
+        "rgpd"
+      ],
+      "type": "innovation",
+      "prompt": "Le 13 août 2024, le NIST publie ses trois premiers standards de chiffrement conçus pour résister aux ordinateurs quantiques. Relie chaque élément à son rôle.",
+      "hint": "Un standard sert à chiffrer et à échanger des clés, l’autre à signer. Le troisième élément n’est pas un standard : c’est la menace.",
+      "explanation": "Fait sourcé (NIST) : FIPS 203 (ML-KEM) sert au chiffrement général et à l’échange de clés ; FIPS 204 (ML-DSA) et FIPS 205 (SLH-DSA) servent aux signatures numériques. Ils répondent au risque qu’un ordinateur quantique puissant casse une grande partie du chiffrement actuel.",
+      "components": [
+        {
+          "id": "c-menace",
+          "text": "Un ordinateur quantique puissant"
+        },
+        {
+          "id": "c-dsa",
+          "text": "FIPS 204 (ML-DSA)"
+        },
+        {
+          "id": "c-kem",
+          "text": "FIPS 203 (ML-KEM)"
+        }
+      ],
+      "roles": [
+        {
+          "id": "r-signatures",
+          "text": "sert aux signatures numériques"
+        },
+        {
+          "id": "r-reglement",
+          "text": "est un règlement européen sur les données personnelles"
+        },
+        {
+          "id": "r-chiffrement",
+          "text": "sert au chiffrement général et à l’échange de clés"
+        },
+        {
+          "id": "r-casser",
+          "text": "pourrait casser une grande partie du chiffrement actuel"
+        }
+      ],
+      "solution": {
+        "c-kem": "r-chiffrement",
+        "c-dsa": "r-signatures",
+        "c-menace": "r-casser"
+      }
+    },
+    {
+      "id": "bouclier-citoyen--decision",
+      "archiveId": "bouclier-citoyen",
+      "sourceArchiveIds": [
+        "bouclier-citoyen"
+      ],
+      "type": "decision",
+      "prompt": "Scénario imaginé, fiction du musée : en 2040, chaque personne garde ses clés d’identité sur son propre appareil. Une équipe doit choisir comment aider quelqu’un qui a perdu cet appareil. Que choisis-tu, et pourquoi ?",
+      "hint": "Pense à ce que le scénario promet : des clés sur l’appareil de la personne et des audits publics. Quel choix reste fidèle à cette promesse ?",
+      "explanation": "Aucune solution n’est parfaite : chacune protège une valeur et en fragilise une autre. Rappel : le Bouclier numérique citoyen est une fiction du musée, pas une technologie existante.",
+      "criteria": [
+        {
+          "id": "controle",
+          "text": "Garder le contrôle de ses données"
+        },
+        {
+          "id": "recuperer",
+          "text": "Pouvoir récupérer son accès"
+        },
+        {
+          "id": "transparence",
+          "text": "Être transparent et auditable"
+        }
+      ],
+      "options": [
+        {
+          "id": "o-copie-cachee",
+          "text": "Garder en secret une copie des clés dans un service central, pour faciliter l’assistance.",
+          "defensible": false,
+          "strengths": [],
+          "tradeoff": "Une copie cachée contredit les clés stockées sur l’appareil et les audits publics du scénario : elle retire la confiance, et la personne ne contrôle plus ses données."
+        },
+        {
+          "id": "o-proches",
+          "text": "Permettre à la personne de désigner des proches de confiance qui l’aideront à récupérer son accès.",
+          "defensible": true,
+          "strengths": [
+            "controle",
+            "recuperer"
+          ],
+          "tradeoff": "La personne garde la main et ne dépend pas d’un organisme central, mais la récupération repose sur des proches et demande de la vigilance."
+        },
+        {
+          "id": "o-sauvegarde",
+          "text": "Prévoir une sauvegarde chiffrée que la personne conserve elle-même, avec des règles publiques et auditables.",
+          "defensible": true,
+          "strengths": [
+            "controle",
+            "transparence"
+          ],
+          "tradeoff": "Aucun intermédiaire n’a accès aux clés, mais si la personne perd aussi sa sauvegarde, l’accès peut disparaître pour de bon."
+        }
+      ]
+    },
+    {
+      "id": "khan-academy--fragments",
+      "archiveId": "khan-academy",
+      "sourceArchiveIds": [
+        "khan-academy"
+      ],
+      "type": "fragments",
+      "prompt": "Dans la salle Société & Éducation, quelques mots de l’histoire de l’école ouverte en ligne se sont effacés. Replace les morceaux manquants.",
+      "hint": "Relis la fiche : le statut de l’organisation, la forme des leçons, et l’origine du chiffre des apprenants.",
+      "explanation": "Mémoire reconstituée. Fait sourcé : Khan Academy est une organisation à but non lucratif fondée par Salman Khan. Elle propose des leçons gratuites en ligne. Le chiffre de plus de 100 millions d’apprenants vient d’organismes tiers : il est à prendre avec prudence.",
+      "segments": [
+        {
+          "kind": "text",
+          "text": "Un enseignement de qualité restait inaccessible à des millions d’élèves. Salman Khan fonde la Khan Academy, une organisation "
+        },
+        {
+          "kind": "blank",
+          "id": "statut"
+        },
+        {
+          "kind": "text",
+          "text": ". Elle propose des leçons vidéo "
+        },
+        {
+          "kind": "blank",
+          "id": "lecons"
+        },
+        {
+          "kind": "text",
+          "text": ", ainsi que des exercices de pratique en ligne. Plus de 100 millions d’apprenants y sont inscrits dans le monde, "
+        },
+        {
+          "kind": "blank",
+          "id": "origine"
+        },
+        {
+          "kind": "text",
+          "text": "."
+        }
+      ],
+      "fragments": [
+        {
+          "id": "f-lucratif",
+          "text": "à but lucratif"
+        },
+        {
+          "id": "f-courtes",
+          "text": "courtes, gratuites et à son rythme"
+        },
+        {
+          "id": "f-tiers",
+          "text": "selon des chiffres publiés par des organismes tiers"
+        },
+        {
+          "id": "f-onu",
+          "text": "selon un décompte officiel de l’ONU"
+        },
+        {
+          "id": "f-nonlucratif",
+          "text": "à but non lucratif"
+        },
+        {
+          "id": "f-payantes",
+          "text": "payantes, réservées aux abonné·es"
+        }
+      ],
+      "solution": {
+        "statut": "f-nonlucratif",
+        "lecons": "f-courtes",
+        "origine": "f-tiers"
+      }
+    },
+    {
+      "id": "odd-2030--timeline",
+      "archiveId": "odd-2030",
+      "sourceArchiveIds": [
+        "odd-2030",
+        "khan-academy",
+        "droit-eau",
+        "universite-sahel"
+      ],
+      "type": "timeline",
+      "prompt": "Dans la salle Société & Éducation, les jalons du partage des savoirs et des droits sont en désordre. Remets-les du plus ancien au plus lointain. L’un d’eux est une fiction du musée.",
+      "hint": "Une université nomade du Sahel est imaginée par le musée : c’est la fiction, située dans le futur. Les trois faits se suivent à quelques années d’écart : cherche un repère pour chacun.",
+      "explanation": "Dans l’ordre : la Khan Academy (2008), le droit à l’eau reconnu par l’ONU (2010), l’Agenda 2030 (2015), puis l’Université ouverte du Sahel (2036), un futur possible imaginé par le musée. Ces jalons partagent un thème, l’accès de toutes et tous aux savoirs et aux droits, mais ce sont des relations plausibles, pas des causalités établies.",
+      "events": [
+        {
+          "id": "e-odd",
+          "text": "L’adoption de l’Agenda 2030 et de ses 17 objectifs",
+          "year": 2015,
+          "status": "historique",
+          "ref": "odd-2030"
+        },
+        {
+          "id": "e-universite",
+          "text": "L’Université ouverte du Sahel (fiction)",
+          "year": 2036,
+          "status": "fiction",
+          "ref": "universite-sahel"
+        },
+        {
+          "id": "e-khan",
+          "text": "La création de la Khan Academy",
+          "year": 2008,
+          "status": "historique",
+          "ref": "khan-academy"
+        },
+        {
+          "id": "e-eau",
+          "text": "La reconnaissance du droit à l’eau par l’ONU",
+          "year": 2010,
+          "status": "historique",
+          "ref": "droit-eau"
+        }
+      ]
+    },
+    {
+      "id": "universite-sahel--fact-or-fiction",
+      "archiveId": "universite-sahel",
+      "sourceArchiveIds": [
+        "universite-sahel",
+        "khan-academy",
+        "odd-2030"
+      ],
+      "type": "fact-or-fiction",
+      "prompt": "Scénario imaginé, fiction du musée : l’Université ouverte du Sahel de 2036 n’existe pas. Pour chaque affirmation, dis s’il s’agit d’un fait sourcé ou d’une fiction du musée.",
+      "hint": "Pour chaque affirmation, demande-toi si l’on peut la retrouver auprès d’une organisation réelle, comme l’ONU ou la Khan Academy, ou si elle décrit une institution imaginée.",
+      "explanation": "Distinction réussie. L’Université ouverte du Sahel est une fiction du musée : un futur possible, pas une institution existante. La Khan Academy et l’Agenda 2030 sont, eux, des faits sourcés.",
+      "statements": [
+        {
+          "id": "s-agenda",
+          "text": "En septembre 2015, les États membres de l’ONU adoptent l’Agenda 2030 et ses 17 objectifs de développement durable.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : c’est l’Agenda 2030 présenté par l’ONU."
+        },
+        {
+          "id": "s-campus",
+          "text": "Des campus solaires itinérants relient des bibliothèques numérisées en arabe, pulaar, soninké, wolof et français.",
+          "verdict": "fiction",
+          "explanation": "Fiction du musée : ces campus sont imaginés dans le scénario de l’Université ouverte du Sahel."
+        },
+        {
+          "id": "s-khan",
+          "text": "Salman Khan fonde la Khan Academy, une organisation à but non lucratif qui propose des leçons gratuites en ligne.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : c’est ainsi que Khan Academy se présente sur son blog."
+        },
+        {
+          "id": "s-partir",
+          "text": "En 2036, apprendre ne signifie plus partir.",
+          "verdict": "fiction",
+          "explanation": "Fiction du musée : c’est la conclusion du scénario imaginé de 2036."
+        }
+      ]
+    },
+    {
+      "id": "droit-eau--fragments",
+      "archiveId": "droit-eau",
+      "sourceArchiveIds": [
+        "droit-eau"
+      ],
+      "type": "fragments",
+      "prompt": "Dans la salle Eau & Agriculture, une page de l’histoire du droit à l’eau est effacée. Replace les morceaux manquants pour la reconstituer.",
+      "hint": "Relis le résultat du vote, ce que la résolution reconnaît, ce qu’elle demande, et ce que le texte précise (ou non) sur les obligations des États.",
+      "explanation": "Mémoire reconstituée. Fait sourcé (ONU) : le 28 juillet 2010, la résolution 64/292 (122 voix pour, aucune contre, 41 abstentions) reconnaît le droit à une eau potable salubre et propre et à l’assainissement comme un droit humain. Elle appelle à fournir des ressources financières et des transferts de technologie, en particulier aux pays en développement. Une résolution de l’Assemblée générale adresse des recommandations aux Membres (Charte de l’ONU) et celle-ci ne précise pas d’obligations juridiques pour les États. Fait sourcé : le 30 septembre 2010, la résolution 15/9 du Conseil des droits de l’homme affirme que ce droit découle du droit à un niveau de vie suffisant et rappelle que des traités existants entraînent des obligations pour les États qui y sont parties. Ce défi s’en tient à ce que disent les textes.",
+      "segments": [
+        {
+          "kind": "text",
+          "text": "Le 28 juillet 2010, l’Assemblée générale de l’ONU adopte la résolution "
+        },
+        {
+          "kind": "blank",
+          "id": "vote"
+        },
+        {
+          "kind": "text",
+          "text": ". Elle reconnaît "
+        },
+        {
+          "kind": "blank",
+          "id": "droit"
+        },
+        {
+          "kind": "text",
+          "text": " comme un droit humain. Elle appelle les États et les organisations internationales à fournir "
+        },
+        {
+          "kind": "blank",
+          "id": "moyens"
+        },
+        {
+          "kind": "text",
+          "text": ", en particulier aux pays en développement. Par elle-même, c’est "
+        },
+        {
+          "kind": "blank",
+          "id": "nature"
+        },
+        {
+          "kind": "text",
+          "text": ". Le 30 septembre 2010, le Conseil des droits de l’homme affirme que ce droit "
+        },
+        {
+          "kind": "blank",
+          "id": "suite"
+        },
+        {
+          "kind": "text",
+          "text": "."
+        }
+      ],
+      "fragments": [
+        {
+          "id": "f-traite",
+          "text": "un traité qui lie tous les États membres"
+        },
+        {
+          "id": "f-droit",
+          "text": "le droit à une eau potable salubre et propre et à l’assainissement"
+        },
+        {
+          "id": "f-gratuite",
+          "text": "un droit à l’eau gratuite et illimitée"
+        },
+        {
+          "id": "f-vote",
+          "text": "64/292, avec 122 voix pour, aucune contre et 41 abstentions"
+        },
+        {
+          "id": "f-isole",
+          "text": "ne se rattache à aucun autre droit humain"
+        },
+        {
+          "id": "f-moyens",
+          "text": "des ressources financières et des transferts de technologie"
+        },
+        {
+          "id": "f-recommandation",
+          "text": "une recommandation de l’Assemblée générale, dont le texte ne précise pas d’obligations juridiques pour les États"
+        },
+        {
+          "id": "f-niveau-vie",
+          "text": "découle du droit à un niveau de vie suffisant"
+        }
+      ],
+      "solution": {
+        "vote": "f-vote",
+        "droit": "f-droit",
+        "moyens": "f-moyens",
+        "nature": "f-recommandation",
+        "suite": "f-niveau-vie"
+      }
+    },
+    {
+      "id": "day-zero--timeline",
+      "archiveId": "day-zero",
+      "sourceArchiveIds": [
+        "day-zero",
+        "droit-eau",
+        "oasis-atmospheriques"
+      ],
+      "type": "timeline",
+      "prompt": "Dans la salle Eau & Agriculture, trois jalons de la mémoire de l’eau sont en désordre. Remets-les du plus ancien au plus lointain. L’un d’eux est une fiction du musée.",
+      "hint": "Les oasis atmosphériques sont une fiction : elles se situent dans le futur. Pour les deux faits, cherche dans ta mémoire une date : celle d’une sécheresse célèbre, celle d’une résolution de l’Assemblée générale de l’ONU.",
+      "explanation": "Dans l’ordre : le droit à l’eau reconnu par l’ONU (2010), la crise du Jour zéro au Cap (2018), puis les oasis atmosphériques (2043), un futur possible imaginé par le musée. Le fil est celui de l’eau, mais les liens restent des relations plausibles, pas des causalités établies.",
+      "events": [
+        {
+          "id": "e-oasis",
+          "text": "Les oasis atmosphériques (fiction)",
+          "year": 2043,
+          "status": "fiction",
+          "ref": "oasis-atmospheriques"
+        },
+        {
+          "id": "e-capetown",
+          "text": "Le Cap évite le Jour zéro",
+          "year": 2018,
+          "status": "historique",
+          "ref": "day-zero"
+        },
+        {
+          "id": "e-droit",
+          "text": "La reconnaissance du droit à l’eau par l’ONU",
+          "year": 2010,
+          "status": "historique",
+          "ref": "droit-eau"
+        }
+      ]
+    },
+    {
+      "id": "oasis-atmospheriques--decision",
+      "archiveId": "oasis-atmospheriques",
+      "sourceArchiveIds": [
+        "oasis-atmospheriques"
+      ],
+      "type": "decision",
+      "prompt": "Scénario imaginé, fiction du musée : en 2043, des tours solaires récoltent l’humidité de l’air pour irriguer des fermes de l’Adrar et du Tagant. L’eau récoltée reste limitée. Comment la répartir, et pourquoi ?",
+      "hint": "Le scénario prévoit une gestion communautaire des quotas. Demande-toi qui décide, et quels besoins passent en premier.",
+      "explanation": "Décider ensemble ou protéger d’abord les besoins essentiels : les deux voies se défendent, avec chaque fois un compromis. Rappel : les oasis atmosphériques sont une fiction du musée.",
+      "criteria": [
+        {
+          "id": "ensemble",
+          "text": "Décider ensemble"
+        },
+        {
+          "id": "essentiel",
+          "text": "Protéger d’abord les besoins essentiels"
+        },
+        {
+          "id": "durable",
+          "text": "Préserver la ressource"
+        }
+      ],
+      "options": [
+        {
+          "id": "o-premier",
+          "text": "Laisser la tour la plus proche prendre toute l’eau, selon le principe du premier arrivé, premier servi.",
+          "defensible": false,
+          "strengths": [],
+          "tradeoff": "Cela risque d’épuiser la ressource et de priver les autres oasis, alors que le scénario repose sur une gestion communautaire des quotas."
+        },
+        {
+          "id": "o-essentiel",
+          "text": "Réserver d’abord l’eau aux besoins essentiels, puis partager le reste entre les fermes.",
+          "defensible": true,
+          "strengths": [
+            "essentiel",
+            "durable"
+          ],
+          "tradeoff": "Les besoins vitaux sont couverts d’abord, mais les autres usages doivent attendre et chacun·e n’a pas son mot à dire."
+        },
+        {
+          "id": "o-quotas",
+          "text": "Fixer des quotas décidés collectivement par les agriculteurs et agricultrices de chaque oasis.",
+          "defensible": true,
+          "strengths": [
+            "ensemble",
+            "durable"
+          ],
+          "tradeoff": "Chacun·e participe aux règles, mais les discussions prennent du temps et les désaccords restent possibles."
+        }
+      ]
+    },
+    {
+      "id": "grande-muraille-verte--fact-or-fiction",
+      "archiveId": "grande-muraille-verte",
+      "sourceArchiveIds": [
+        "grande-muraille-verte",
+        "canopee-sahelienne"
+      ],
+      "type": "fact-or-fiction",
+      "prompt": "Dans la salle Planète & Biodiversité, le présent et un futur imaginé se confondent autour de la Grande Muraille Verte. Pour chaque affirmation, dis s’il s’agit d’un fait sourcé ou d’une fiction du musée.",
+      "hint": "Les faits se retrouvent dans les pages de la CNULCD, la convention de l’ONU sur la désertification. Le reste décrit-il quelque chose de mesuré, ou un futur imaginé ?",
+      "explanation": "Affirmations bien triées. Le lancement en 2007, l’objectif de 100 millions d’hectares et les plus de vingt pays sont des faits sourcés (CNULCD). Les capteurs et les alertes SMS viennent du scénario imaginé de la Canopée sahélienne : une fiction du musée.",
+      "statements": [
+        {
+          "id": "s-alertes",
+          "text": "Sur le corridor Kaédi — Niamey, des alertes SMS sont envoyées aux familles gardiennes des jeunes arbres.",
+          "verdict": "fiction",
+          "explanation": "Fiction du musée : ces alertes sont imaginées dans le scénario de la Canopée sahélienne (2041)."
+        },
+        {
+          "id": "s-lancement",
+          "text": "L’initiative est lancée en 2007 par l’Union africaine.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : la CNULCD indique un lancement en 2007 par l’Union africaine."
+        },
+        {
+          "id": "s-objectif",
+          "text": "Son objectif affiché est de restaurer 100 millions d’hectares de terres dégradées d’ici 2030.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : c’est l’objectif affiché, que la fiche présente comme un immense défi."
+        },
+        {
+          "id": "s-capteurs",
+          "text": "En 2041, un réseau de capteurs solaires entretenu par les écoles signale en temps réel les parcelles en stress hydrique.",
+          "verdict": "fiction",
+          "explanation": "Fiction du musée : ce réseau de capteurs est un scénario imaginé pour 2041."
+        },
+        {
+          "id": "s-pays",
+          "text": "Elle est mise en œuvre dans plus de vingt pays africains.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : la CNULCD parle d’une mise en œuvre dans plus de vingt pays africains."
+        }
+      ]
+    },
+    {
+      "id": "cadre-kunming-montreal--innovation",
+      "archiveId": "cadre-kunming-montreal",
+      "sourceArchiveIds": [
+        "cadre-kunming-montreal"
+      ],
+      "type": "innovation",
+      "prompt": "Le cadre de Kunming-Montréal fixe 23 cibles pour 2030. Relie chaque élément du cadre à ce qu’il prévoit.",
+      "hint": "La cible 3 parle de conserver, la cible 2 de restaurer. Une troisième exigence concerne les droits de certaines communautés.",
+      "explanation": "Fait sourcé (CBD) : la cible 3 vise au moins 30 % des zones terrestres, côtières et marines conservées et gérées efficacement ; la cible 2 vise au moins 30 % des écosystèmes dégradés en restauration effective. Le cadre prévoit aussi la reconnaissance et le respect des droits des peuples autochtones et des communautés locales.",
+      "components": [
+        {
+          "id": "c-cible2",
+          "text": "La cible 2"
+        },
+        {
+          "id": "c-autochtones",
+          "text": "Les peuples autochtones et les communautés locales"
+        },
+        {
+          "id": "c-cible3",
+          "text": "La cible 3"
+        }
+      ],
+      "roles": [
+        {
+          "id": "r-conserver",
+          "text": "au moins 30 % des zones terrestres, côtières et marines conservées et gérées efficacement"
+        },
+        {
+          "id": "r-interdire",
+          "text": "toute activité humaine interdite sur un tiers du territoire"
+        },
+        {
+          "id": "r-restaurer",
+          "text": "au moins 30 % des écosystèmes dégradés en restauration effective"
+        },
+        {
+          "id": "r-droits",
+          "text": "leurs droits sont reconnus et respectés"
+        }
+      ],
+      "solution": {
+        "c-cible3": "r-conserver",
+        "c-cible2": "r-restaurer",
+        "c-autochtones": "r-droits"
+      }
+    },
+    {
+      "id": "ignition-fusion--fact-or-fiction",
+      "archiveId": "ignition-fusion",
+      "sourceArchiveIds": [
+        "ignition-fusion",
+        "hydrogene-nouakchott"
+      ],
+      "type": "fact-or-fiction",
+      "prompt": "Dans la salle Énergie & Climat, une expérience de laboratoire côtoie un futur imaginé. Classe chaque affirmation : fait sourcé ou fiction du musée ?",
+      "hint": "Les mesures de Livermore viennent du laboratoire LLNL. Tout ce qui se passe en 2039 à Nouakchott est une fiction du musée.",
+      "explanation": "Bien joué. Le résultat de Livermore, les 192 faisceaux et le principe de la capsule sont des faits sourcés (LLNL). Le port d’hydrogène de Nouakchott est un scénario imaginé : une fiction du musée.",
+      "statements": [
+        {
+          "id": "s-village",
+          "text": "En 2039, un port d’hydrogène vert alimente aussi les villages voisins en électricité.",
+          "verdict": "fiction",
+          "explanation": "Fiction du musée : ce port est un scénario imaginé pour 2039."
+        },
+        {
+          "id": "s-record",
+          "text": "Le 5 décembre 2022, 2,05 MJ d’énergie laser délivrés à la cible produisent 3,15 MJ d’énergie de fusion.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : ces mesures sont publiées par le Lawrence Livermore National Laboratory."
+        },
+        {
+          "id": "s-faisceaux",
+          "text": "Jusqu’à 192 faisceaux laser sont tirés dans un petit cylindre creux d’environ un centimètre.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : c’est le dispositif décrit par le laboratoire."
+        },
+        {
+          "id": "s-local",
+          "text": "Dans ce scénario, 30 % de la production est réservée aux foyers, aux écoles et aux dispensaires.",
+          "verdict": "fiction",
+          "explanation": "Fiction du musée : ce chiffre vient du scénario imaginé de Nouakchott, pas d’une mesure."
+        },
+        {
+          "id": "s-capsule",
+          "text": "Les isotopes d’hydrogène de la capsule sont comprimés jusqu’à la fusion.",
+          "verdict": "fait",
+          "explanation": "Fait sourcé : c’est le principe décrit par le laboratoire LLNL pour cette expérience."
+        }
+      ]
+    },
+    {
+      "id": "vaccins-arnm--timeline",
+      "archiveId": "vaccins-arnm",
+      "sourceArchiveIds": [
+        "vaccins-arnm",
+        "crispr",
+        "vaccin-paludisme",
+        "diagnostic-universel"
+      ],
+      "type": "timeline",
+      "prompt": "Dans la salle Santé & Médecine, quatre jalons de la santé sont en désordre. Remets-les du plus ancien au plus lointain. L’un d’eux est une fiction du musée.",
+      "hint": "Le diagnostic de poche est une fiction, située dans le futur. Pour les trois faits, repère le moment de la pandémie de COVID-19, celui d’une recommandation de l’OMS pour les enfants, et celui de la démonstration de CRISPR.",
+      "explanation": "Dans l’ordre : CRISPR-Cas9 (2012), les premiers vaccins à ARNm (2020), la recommandation du vaccin contre le paludisme (2021), puis le diagnostic universel de poche (2044), un futur possible imaginé par le musée. Ces jalons illustrent la santé de demain, mais ce sont des relations plausibles, pas des causalités établies.",
+      "events": [
+        {
+          "id": "e-paludisme",
+          "text": "La recommandation par l’OMS du vaccin contre le paludisme",
+          "year": 2021,
+          "status": "historique",
+          "ref": "vaccin-paludisme"
+        },
+        {
+          "id": "e-diagnostic",
+          "text": "Le diagnostic universel de poche (fiction)",
+          "year": 2044,
+          "status": "fiction",
+          "ref": "diagnostic-universel"
+        },
+        {
+          "id": "e-crispr",
+          "text": "La démonstration de CRISPR-Cas9 comme outil programmable",
+          "year": 2012,
+          "status": "historique",
+          "ref": "crispr"
+        },
+        {
+          "id": "e-arnm",
+          "text": "Les premiers vaccins à ARN messager contre la COVID-19",
+          "year": 2020,
+          "status": "historique",
+          "ref": "vaccins-arnm"
+        }
+      ]
+    },
+    {
+      "id": "m-pesa--innovation",
+      "archiveId": "m-pesa",
+      "sourceArchiveIds": [
+        "m-pesa"
+      ],
+      "type": "innovation",
+      "prompt": "En mars 2007, Safaricom lance M-Pesa au Kenya, sur de simples téléphones mobiles. Relie chaque étape du service à ce qui s’y passe.",
+      "hint": "Suis le trajet de l’argent, de la personne qui envoie à celle qui reçoit. À quel moment un agent local intervient-il ?",
+      "explanation": "Fait sourcé (Vodafone) : on dépose des espèces chez un agent local, converties en argent électronique ; on les envoie à un autre numéro de téléphone ; le destinataire les retire chez son agent. Le service est conçu pour des téléphones basiques.",
+      "components": [
+        {
+          "id": "c-retrait",
+          "text": "Le retrait d’espèces"
+        },
+        {
+          "id": "c-depot",
+          "text": "Le dépôt d’espèces"
+        },
+        {
+          "id": "c-envoi",
+          "text": "L’envoi"
+        }
+      ],
+      "roles": [
+        {
+          "id": "r-agent-destinataire",
+          "text": "se fait chez l’agent du destinataire"
+        },
+        {
+          "id": "r-agent-local",
+          "text": "se fait chez un agent local, puis l’argent est converti en argent électronique"
+        },
+        {
+          "id": "r-guichet",
+          "text": "se fait à un guichet automatique"
+        },
+        {
+          "id": "r-numero",
+          "text": "se fait vers un autre numéro de téléphone"
+        }
+      ],
+      "solution": {
+        "c-depot": "r-agent-local",
+        "c-envoi": "r-numero",
+        "c-retrait": "r-agent-destinataire"
+      }
+    },
+    {
+      "id": "odd-2030--fragments",
+      "archiveId": "odd-2030",
+      "sourceArchiveIds": [
+        "odd-2030"
+      ],
+      "type": "fragments",
+      "prompt": "L’histoire de l’Agenda 2030 est incomplète dans la salle Société & Éducation. Choisis les morceaux qui manquent pour la compléter.",
+      "hint": "Relis la fiche : les chiffres de l’Agenda, la façon dont le texte relie les objectifs entre eux, et la nuance du dernier rapport de l’ONU.",
+      "explanation": "Mémoire reconstituée. Fait sourcé (ONU) : le 25 septembre 2015, l’Assemblée générale adopte la résolution 70/1, qui fixe 17 objectifs et 169 cibles. Le texte les décrit comme intégrés et indissociables, et il est accepté par tous les pays. Fait sourcé (rapport de l’ONU sur les ODD 2026) : les gains sont réels, mais inégaux et insuffisants ; sur les 139 cibles disposant de données de tendance, 36 % sont en bonne voie ou progressent de façon modérée. Le même rapport conclut qu’un dernier effort décisif peut garder l’Agenda 2030 à portée.",
+      "segments": [
+        {
+          "kind": "text",
+          "text": "Le 25 septembre 2015, l’Assemblée générale de l’ONU adopte l’Agenda 2030 : "
+        },
+        {
+          "kind": "blank",
+          "id": "structure"
+        },
+        {
+          "kind": "text",
+          "text": ". Le texte décrit ces objectifs comme "
+        },
+        {
+          "kind": "blank",
+          "id": "vision"
+        },
+        {
+          "kind": "text",
+          "text": ". En 2026, le rapport de l’ONU sur les ODD dresse ce bilan : "
+        },
+        {
+          "kind": "blank",
+          "id": "bilan"
+        },
+        {
+          "kind": "text",
+          "text": "."
+        }
+      ],
+      "fragments": [
+        {
+          "id": "f-separes",
+          "text": "indépendants les uns des autres, à atteindre un par un"
+        },
+        {
+          "id": "f-bilan",
+          "text": "des progrès réels, mais inégaux et insuffisants"
+        },
+        {
+          "id": "f-17",
+          "text": "17 objectifs et 169 cibles"
+        },
+        {
+          "id": "f-lie",
+          "text": "intégrés et indissociables, en équilibrant les dimensions économique, sociale et environnementale"
+        },
+        {
+          "id": "f-atteints",
+          "text": "toutes les cibles sont déjà atteintes"
+        },
+        {
+          "id": "f-huit",
+          "text": "huit objectifs, sans cibles"
+        }
+      ],
+      "solution": {
+        "structure": "f-17",
+        "vision": "f-lie",
+        "bilan": "f-bilan"
+      }
+    },
+    {
+      "id": "day-zero--decision",
+      "archiveId": "day-zero",
+      "sourceArchiveIds": [
+        "day-zero"
+      ],
+      "type": "decision",
+      "prompt": "En 2018, Le Cap limite la consommation à 50 litres par personne et par jour à partir de février, pour éviter le Jour zéro. Exercice de réflexion : imagine une autre ville en sécheresse. Comment encourager les économies d’eau, et pourquoi ?",
+      "hint": "Les mesures du Cap combinaient des restrictions par paliers et une tarification progressive. Chacune sert une valeur différente.",
+      "explanation": "Fait sourcé : au Cap, la consommation a fortement baissé en 2018, avec des restrictions par paliers et une tarification progressive ; les pluies de l’hiver ont ensuite fait remonter les barrages. Pour une autre ville, plusieurs choix se défendent, avec chacun un compromis.",
+      "criteria": [
+        {
+          "id": "equite",
+          "text": "Appliquer la même règle à toutes et tous"
+        },
+        {
+          "id": "inciter",
+          "text": "Inciter plutôt qu’imposer"
+        },
+        {
+          "id": "urgence",
+          "text": "Agir vite face à l’urgence"
+        }
+      ],
+      "options": [
+        {
+          "id": "o-pluie",
+          "text": "Ne rien changer et attendre la pluie.",
+          "defensible": false,
+          "strengths": [],
+          "tradeoff": "Sans action collective, le risque de manquer d’eau reste entier : au Cap, les économies d’eau de toute la ville ont fortement réduit la consommation avant le retour des pluies."
+        },
+        {
+          "id": "o-tarif",
+          "text": "Mettre en place une tarification progressive : plus on consomme, plus l’eau coûte.",
+          "defensible": true,
+          "strengths": [
+            "inciter"
+          ],
+          "tradeoff": "Elle incite à économiser tout en laissant le choix, mais elle pèse davantage sur les foyers modestes si la facture augmente."
+        },
+        {
+          "id": "o-limite",
+          "text": "Fixer une limite de consommation identique par personne.",
+          "defensible": true,
+          "strengths": [
+            "equite",
+            "urgence"
+          ],
+          "tradeoff": "La règle est simple, juste et rapide à appliquer, mais elle ne tient pas compte des besoins différents des foyers."
+        }
+      ]
+    }
+  ],
+  "earth": {
+    "regions": [
+      {
+        "id": "mauritanie",
+        "label": "Mauritanie",
+        "rot": [
+          10.5,
+          -20
+        ],
+        "now": [
+          {
+            "kind": "fait",
+            "id": "mr-degradation",
+            "text": "Selon la CNULCD (avril 2024), 1,28 million des 4,3 millions d’habitants de la Mauritanie sont exposés à la dégradation des terres, qui couvre 60 % du territoire.",
+            "sources": [
+              {
+                "label": "CNULCD, 23 avril 2024 : visite de la Secrétaire exécutive en Mauritanie",
+                "url": "https://www.unccd.int/node/26238",
+                "consultedOn": "2026-12-02",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "kind": "fait",
+            "id": "mr-muraille",
+            "text": "La Mauritanie est l’un des 22 pays qui mettent en œuvre la Grande Muraille Verte, lancée en 2007 par l’Union africaine avec l’objectif de restaurer 100 millions d’hectares de terres dégradées d’ici 2030.",
+            "sources": [
+              {
+                "label": "CNULCD : Initiative Grande Muraille Verte",
+                "url": "https://www.unccd.int/our-work/ggwi",
+                "consultedOn": "2026-12-02",
+                "verification": "page-lue"
+              },
+              {
+                "label": "CNULCD, 23 avril 2024 : visite de la Secrétaire exécutive en Mauritanie",
+                "url": "https://www.unccd.int/node/26238",
+                "consultedOn": "2026-12-02",
+                "verification": "page-lue"
+              }
+            ],
+            "archiveIds": [
+              "grande-muraille-verte"
+            ]
+          },
+          {
+            "kind": "fait",
+            "id": "mr-solaire",
+            "text": "Selon l’IRENA (2015), la centrale solaire Cheikh Zayed (15 MW crête), mise en service à Nouakchott en 2013, fournissait 7 % de l’électricité de la capitale. En 2024, 52,2 % des Mauritaniens avaient accès à l’électricité (Banque mondiale).",
+            "sources": [
+              {
+                "label": "IRENA (2015) : Renewables Readiness Assessment, Mauritanie",
+                "url": "https://www.irena.org/-/media/Files/IRENA/RRA/Country-Report/IRENA_RRA_Mauritania_EN_2015.pdf",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              },
+              {
+                "label": "Banque mondiale, Indicateurs du développement dans le monde : accès à l’électricité, Mauritanie (données)",
+                "url": "https://api.worldbank.org/v2/country/MRT/indicator/EG.ELC.ACCS.ZS?format=json&mrv=3",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "kind": "fait",
+            "id": "mr-peche",
+            "text": "Selon la Banque mondiale (2026), la pêche représente 2,8 % du PIB mauritanien, environ 66 000 emplois directs et 300 000 indirects, et 20 % des recettes d’exportation ; le pays est le deuxième producteur et exportateur africain de produits de la pêche.",
+            "sources": [
+              {
+                "label": "Banque mondiale (janv. 2026) : document d’information du programme WACA, P509153",
+                "url": "https://documents1.worldbank.org/curated/en/099012126194019234/pdf/P509153-6a76b42a-6b12-477b-94bc-b3801393ee06.pdf",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "kind": "fait",
+            "id": "mr-eau",
+            "text": "Le projet Aftout Es-Saheli prélève l’eau du fleuve Sénégal à environ 200 km de Nouakchott ; selon la Banque africaine de développement (2020), près d’un million d’habitants de la capitale et de sa banlieue ont ainsi accès à l’eau potable.",
+            "sources": [
+              {
+                "label": "Fonds OPEP pour le développement international : Aftout Es-Saheli Water Supply Project",
+                "url": "https://opecfund.org/operations/list/aftout-es-saheli-water-supply-project",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              },
+              {
+                "label": "Banque africaine de développement, article repris par AllAfrica (avril 2020) : projet Aftout Essahli",
+                "url": "https://fr.allafrica.com/stories/202004010873.html",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "kind": "fait",
+            "id": "mr-riz",
+            "text": "La production agricole mauritanienne provient surtout des périmètres irrigués de la vallée du fleuve Sénégal, où les rendements de riz atteignent environ 5 tonnes par hectare, parmi les plus élevés d’Afrique subsaharienne (Banque mondiale, 2019).",
+            "sources": [
+              {
+                "label": "Banque mondiale (2019) : document d’information du projet P168847, agriculture et élevage",
+                "url": "https://documents1.worldbank.org/curated/en/472511551636875532/pdf/Concept-Project-Information-Document-PID-Integrated-Agriculture-and-Livestock-in-Rainfed-Areas-P168847.pdf",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "kind": "fait",
+            "id": "mr-arguin",
+            "text": "Inscrit au patrimoine mondial en 1989, le Parc national du Banc d’Arguin accueille en hiver plus de 2 millions d’oiseaux limicoles et constitue la plus grande zone d’alimentation, de nourricerie et de frai pour les poissons d’Afrique de l’Ouest (UICN).",
+            "sources": [
+              {
+                "label": "UICN, World Heritage Outlook : Parc national du Banc d’Arguin",
+                "url": "https://worldheritageoutlook.iucn.org/node/1036",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              },
+              {
+                "label": "UNESCO, Centre du patrimoine mondial : Parc national du Banc d’Arguin",
+                "url": "https://whc.unesco.org/en/list/506/",
+                "consultedOn": "2026-12-03",
+                "verification": "extrait"
+              }
+            ]
+          },
+          {
+            "kind": "fait",
+            "id": "mr-ksour",
+            "text": "Les anciens ksour de Ouadane, Chinguetti, Tichitt et Oualata, villes étapes des routes caravanières transsahariennes, sont inscrits au patrimoine mondial de l’UNESCO depuis 1996.",
+            "sources": [
+              {
+                "label": "UNESCO, Centre du patrimoine mondial : anciens ksour de Ouadane, Chinguetti, Tichitt et Oualata",
+                "url": "https://whc.unesco.org/en/list/750/",
+                "consultedOn": "2026-12-03",
+                "verification": "extrait"
+              }
+            ]
+          }
+        ],
+        "future": [
+          {
+            "kind": "scenario",
+            "id": "mr-corridors",
+            "text": "Des corridors verts continus relient des villages du Sahel et sont entretenus par des capteurs citoyens.",
+            "archiveIds": [
+              "canopee-sahelienne"
+            ]
+          },
+          {
+            "kind": "scenario",
+            "id": "mr-hydrogene",
+            "text": "Le vent et le soleil mauritaniens alimentent un port d’hydrogène vert à Nouakchott.",
+            "archiveIds": [
+              "hydrogene-nouakchott"
+            ]
+          },
+          {
+            "kind": "scenario",
+            "id": "mr-oasis",
+            "text": "Des tours solaires récoltent l’humidité de l’air pour irriguer des oasis de l’Adrar.",
+            "archiveIds": [
+              "oasis-atmospheriques"
+            ]
+          },
+          {
+            "kind": "scenario",
+            "id": "mr-arguin-cogestion",
+            "text": "Pêcheurs imraguen et scientifiques cogèrent les zones de reproduction du Banc d’Arguin ; les prises sont suivies et partagées en continu."
+          },
+          {
+            "kind": "scenario",
+            "id": "mr-vallee",
+            "text": "Dans la vallée du fleuve Sénégal, des coopératives pilotent une irrigation économe et des variétés adaptées à la chaleur."
+          },
+          {
+            "kind": "scenario",
+            "id": "mr-manuscrits",
+            "text": "Les manuscrits des bibliothèques des ksour sont numérisés sur place par des jeunes formés dans leur ville, et consultables dans le monde entier."
+          }
+        ]
+      },
+      {
+        "id": "afrique",
+        "label": "Afrique",
+        "rot": [
+          -18,
+          -5
+        ],
+        "now": [
+          {
+            "kind": "fait",
+            "id": "af-electricite",
+            "text": "En 2023, 600 millions d’Africains subsahariens n’avaient toujours pas accès à l’électricité, soit 80 % de la population mondiale concernée (AIE, novembre 2024).",
+            "sources": [
+              {
+                "label": "AIE, 15 novembre 2024 : l’accès à l’électricité continue de progresser en 2024",
+                "url": "https://www.iea.org/commentaries/electricity-access-continues-to-improve-in-2024-after-first-global-setback-in-decades",
+                "consultedOn": "2026-12-02",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "kind": "fait",
+            "id": "af-mpesa",
+            "text": "En mars 2007, Safaricom (associé de Vodafone au Kenya) lance M-Pesa : convertir de l’argent en monnaie électronique sur sa carte SIM, l’envoyer par SMS, le retirer chez un agent.",
+            "sources": [
+              {
+                "label": "Vodafone : l’histoire de M-Pesa",
+                "url": "https://www.vodafone.com/news/newsroom/digital-society/m-pesa-created",
+                "consultedOn": "2026-12-02",
+                "verification": "page-lue"
+              }
+            ],
+            "archiveIds": [
+              "m-pesa"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "kind": "scenario",
+            "id": "af-diagnostic",
+            "text": "Un diagnostic médical de poche, peu coûteux, circule entre Dakar et Lyon.",
+            "archiveIds": [
+              "diagnostic-universel"
+            ]
+          },
+          {
+            "kind": "scenario",
+            "id": "af-universite",
+            "text": "Une université nomade et numérique renoue avec les grandes bibliothèques du désert.",
+            "archiveIds": [
+              "universite-sahel"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "europe",
+        "label": "Europe",
+        "rot": [
+          -10,
+          -48
+        ],
+        "now": [
+          {
+            "kind": "fait",
+            "id": "eu-rgpd",
+            "text": "Le règlement (UE) 2016/679, dit RGPD, a été pris le 27 avril 2016 par le Parlement européen et le Conseil pour encadrer la protection des données personnelles.",
+            "sources": [
+              {
+                "label": "CNIL : texte du RGPD, règlement (UE) 2016/679",
+                "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees",
+                "consultedOn": "2026-12-02",
+                "verification": "page-lue"
+              }
+            ],
+            "archiveIds": [
+              "rgpd"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "kind": "scenario",
+            "id": "eu-reseaux",
+            "text": "Les réseaux électriques européens et nord-africains sont interconnectés et échangent du solaire."
+          },
+          {
+            "kind": "scenario",
+            "id": "eu-villes",
+            "text": "Les centres-villes se passent de véhicules thermiques."
+          }
+        ]
+      },
+      {
+        "id": "ameriques",
+        "label": "Amériques",
+        "rot": [
+          85,
+          -20
+        ],
+        "now": [
+          {
+            "kind": "fait",
+            "id": "am-fusion",
+            "text": "Le 5 décembre 2022, la National Ignition Facility (LLNL, Californie) a produit 3,15 MJ d’énergie de fusion à partir de 2,05 MJ d’énergie laser délivrée à la cible.",
+            "sources": [
+              {
+                "label": "LLNL : Achieving fusion ignition",
+                "url": "https://lmf.llnl.gov/science/achieving-fusion-ignition",
+                "consultedOn": "2026-12-02",
+                "verification": "page-lue"
+              }
+            ],
+            "archiveIds": [
+              "ignition-fusion"
+            ]
+          },
+          {
+            "kind": "fait",
+            "id": "am-biodiversite",
+            "text": "Le Cadre mondial de la biodiversité de Kunming-Montréal a été adopté en décembre 2022 lors de la COP15, avec 4 objectifs pour 2050 et 23 cibles pour 2030.",
+            "sources": [
+              {
+                "label": "CDB : Cadre mondial de la biodiversité de Kunming-Montréal",
+                "url": "https://www.cbd.int/gbf",
+                "consultedOn": "2026-12-02",
+                "verification": "page-lue"
+              }
+            ],
+            "archiveIds": [
+              "cadre-kunming-montreal"
+            ]
+          }
+        ],
+        "future": [
+          {
+            "kind": "scenario",
+            "id": "am-amazonie",
+            "text": "L’Amazonie est largement protégée et co-gérée avec les peuples qui y vivent."
+          },
+          {
+            "kind": "scenario",
+            "id": "am-centrales",
+            "text": "Des centrales de fusion expérimentales sont raccordées à un réseau électrique."
+          }
+        ]
+      },
+      {
+        "id": "asie",
+        "label": "Asie",
+        "rot": [
+          -95,
+          -30
+        ],
+        "now": [
+          {
+            "kind": "fait",
+            "id": "as-solaire",
+            "text": "Selon l’AIE (2022), la part de la Chine dépasse 80 % à toutes les étapes de fabrication des panneaux solaires, soit plus de deux fois sa part de la demande mondiale.",
+            "sources": [
+              {
+                "label": "AIE (2022) : Solar PV Global Supply Chains",
+                "url": "https://www.iea.org/reports/solar-pv-global-supply-chains/executive-summary",
+                "consultedOn": "2026-12-02",
+                "verification": "page-lue"
+              }
+            ]
+          }
+        ],
+        "future": [
+          {
+            "kind": "scenario",
+            "id": "as-eponges",
+            "text": "Les villes-éponges absorbent les pluies violentes et rafraîchissent les quartiers."
+          },
+          {
+            "kind": "scenario",
+            "id": "as-rizieres",
+            "text": "Les rizières émettent beaucoup moins de méthane grâce à de nouvelles pratiques d’irrigation."
+          }
+        ]
+      },
+      {
+        "id": "oceanie",
+        "label": "Océanie",
+        "rot": [
+          -140,
+          25
+        ],
+        "now": [
+          {
+            "kind": "fait",
+            "id": "oc-niveau-mer",
+            "text": "Selon l’OMM (août 2024), le niveau de la mer a monté d’environ 10 à 15 cm depuis 1993 dans l’ouest du Pacifique tropical ; les îles du Pacifique, à 1 ou 2 mètres d’altitude en moyenne, ne représentent que 0,02 % des émissions mondiales.",
+            "sources": [
+              {
+                "label": "OMM, 27 août 2024 : le changement climatique transforme les îles du Pacifique",
+                "url": "https://wmo.int/news/media-centre/climate-change-transforms-pacific-islands",
+                "consultedOn": "2026-12-02",
+                "verification": "page-lue"
+              }
+            ]
+          }
+        ],
+        "future": [
+          {
+            "kind": "scenario",
+            "id": "oc-recifs",
+            "text": "Des récifs coralliens sont restaurés par l’aquaculture corallienne."
+          },
+          {
+            "kind": "scenario",
+            "id": "oc-archipels",
+            "text": "Des archipels produisent eux-mêmes leur énergie."
+          }
+        ]
+      }
+    ],
+    "nav": [
+      {
+        "id": "mauritanie",
+        "label": "Mauritanie",
+        "rot": [
+          10.5,
+          -20
+        ],
+        "continent": "Afrique"
+      },
+      {
+        "id": "afrique",
+        "label": "Afrique",
+        "rot": [
+          -18,
+          -5
+        ],
+        "continent": "Afrique"
+      },
+      {
+        "id": "europe",
+        "label": "Europe",
+        "rot": [
+          -10,
+          -48
+        ],
+        "continent": "Europe"
+      },
+      {
+        "id": "ameriques",
+        "label": "Amériques",
+        "rot": [
+          85,
+          -20
+        ],
+        "continent": "Amériques"
+      },
+      {
+        "id": "asie",
+        "label": "Asie",
+        "rot": [
+          -95,
+          -30
+        ],
+        "continent": "Asie"
+      },
+      {
+        "id": "oceanie",
+        "label": "Océanie",
+        "rot": [
+          -140,
+          25
+        ],
+        "continent": "Océanie"
+      }
+    ],
+    "eras": {
+      "2026": {
+        "title": "2026 — Monde réel",
+        "detail": "faits sourcés d’aujourd’hui"
+      },
+      "2046": {
+        "title": "2046 — Futur imaginé",
+        "detail": "scénarios fictifs, jamais des prévisions"
+      }
+    }
+  },
+  "nouakchott": {
+    "themes": [
+      {
+        "id": "climat",
+        "number": "01",
+        "title": "Adaptation climatique",
+        "question": "Comment vivre dans une ville basse, exposée à l’eau qui monte par le sol et tombe du ciel ?",
+        "facts": [
+          {
+            "id": "nk-climat-nappe",
+            "text": "Selon la Banque mondiale (2015), Nouakchott se situe en grande partie sous le niveau de la mer. La ville est particulièrement exposée à la remontée de la nappe phréatique, aux intrusions d’eau de mer et aux fortes pluies ; des inondations graves, parfois meurtrières, l’ont frappée au cours des dernières décennies.",
+            "sources": [
+              {
+                "label": "Banque mondiale, blog Voices (2015) : Mauritania’s race against the rising sea",
+                "url": "https://blogs.worldbank.org/en/voices/mauritania-s-race-against-rising-sea",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          }
+        ],
+        "futures": {
+          "preoccupant": {
+            "id": "climat-preoccupant",
+            "kind": "preoccupant",
+            "fiction": true,
+            "title": "Des quartiers les pieds dans l’eau",
+            "text": "Chaque saison des pluies, des quartiers bas restent inondés pendant des semaines. L’eau salée remonte par les sols, ronge les fondations et isole écoles et dispensaires. Les familles qui le peuvent partent ; les autres s’adaptent seules."
+          },
+          "resilient": {
+            "id": "climat-resilient",
+            "kind": "resilient",
+            "fiction": true,
+            "title": "Des bassins devenus jardins",
+            "text": "Les zones basses ont été réaménagées en bassins de rétention plantés, qui deviennent des parcs en saison sèche. Un drainage entretenu par la ville et les quartiers évacue les pluies, et une carte publique des zones inondables guide chaque permis de construire."
+          }
+        },
+        "levers": [
+          "Cartographier les zones inondables et inscrire cette carte dans les règles d’urbanisme.",
+          "Financer le drainage pluvial et, surtout, son entretien quartier par quartier."
+        ]
+      },
+      {
+        "id": "littoral",
+        "number": "02",
+        "title": "Protection côtière",
+        "question": "Que devient une capitale dont le rempart contre l’océan est un cordon de sable ?",
+        "facts": [
+          {
+            "id": "nk-littoral-mer",
+            "text": "D’après la Banque mondiale (2026), la hausse du niveau de la mer devrait atteindre 0,3 m d’ici 2050 en Mauritanie ; protéger le cordon dunaire côtier de Nouakchott est jugé essentiel pour préserver la ville des submersions marines.",
+            "sources": [
+              {
+                "label": "Banque mondiale (janv. 2026) : document d’information du programme WACA, P509153",
+                "url": "https://documents1.worldbank.org/curated/en/099012126194019234/pdf/P509153-6a76b42a-6b12-477b-94bc-b3801393ee06.pdf",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "id": "nk-littoral-waca",
+            "text": "En avril 2026, la Banque mondiale a lancé en Mauritanie le programme WACA+, dont la première phase (Bénin et Mauritanie) est approuvée pour 212 millions de dollars. Il soutient notamment le renforcement du cordon dunaire qui protège Nouakchott des inondations et de la submersion.",
+            "sources": [
+              {
+                "label": "Banque mondiale, communiqué du 28 avril 2026 : lancement de WACA+ en Mauritanie",
+                "url": "https://www.worldbank.org/en/news/press-release/2026/04/30/strengthening-coastal-resilience-and-the-blue-economy-in-west-africa-launch-of-waca-in-mauritania",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          }
+        ],
+        "futures": {
+          "preoccupant": {
+            "id": "littoral-preoccupant",
+            "kind": "preoccupant",
+            "fiction": true,
+            "title": "La brèche",
+            "text": "Le cordon dunaire, affaibli par les prélèvements de sable et les passages, cède lors d’une tempête. L’océan s’engouffre dans les quartiers proches de la côte ; la ville recule sans plan, rue après rue."
+          },
+          "resilient": {
+            "id": "littoral-resilient",
+            "kind": "resilient",
+            "fiction": true,
+            "title": "La dune, bien commun",
+            "text": "Le cordon dunaire est protégé comme un équipement public : clôtures brise-vent, plantes fixatrices, prélèvements de sable interdits. Des relevés réguliers suivent le trait de côte et les habitants participent aux chantiers de replantation."
+          }
+        },
+        "levers": [
+          "Interdire et contrôler l’extraction de sable sur le cordon dunaire.",
+          "Restaurer la végétation des dunes et suivre le trait de côte dans la durée."
+        ]
+      },
+      {
+        "id": "eau",
+        "number": "03",
+        "title": "Gestion de l’eau",
+        "question": "Comment une ville du désert boit-elle, et à quel prix ?",
+        "facts": [
+          {
+            "id": "nk-eau-aftout",
+            "text": "Le projet Aftout Es-Saheli prélève l’eau du fleuve Sénégal à Aftout, à environ 200 km de Nouakchott, pour alimenter la capitale. Le Fonds OPEP, l’un de ses financeurs, le présente comme achevé.",
+            "sources": [
+              {
+                "label": "Fonds OPEP pour le développement international : Aftout Es-Saheli Water Supply Project",
+                "url": "https://opecfund.org/operations/list/aftout-es-saheli-water-supply-project",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "id": "nk-eau-acces",
+            "text": "Selon la Banque africaine de développement (2020), près d’un million d’habitants de Nouakchott et de sa banlieue ont désormais accès à l’eau potable grâce à ce projet.",
+            "sources": [
+              {
+                "label": "Banque africaine de développement, article repris par AllAfrica (avril 2020) : projet Aftout Essahli",
+                "url": "https://fr.allafrica.com/stories/202004010873.html",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          }
+        ],
+        "futures": {
+          "preoccupant": {
+            "id": "eau-preoccupant",
+            "kind": "preoccupant",
+            "fiction": true,
+            "title": "L’eau au bidon",
+            "text": "La ville dépend d’une seule grande adduction. À chaque panne, des camions-citernes sillonnent les périphéries et le prix de l’eau au bidon s’envole. Les fuites du réseau ne sont jamais réparées."
+          },
+          "resilient": {
+            "id": "eau-resilient",
+            "kind": "resilient",
+            "fiction": true,
+            "title": "Plusieurs sources, un droit",
+            "text": "La ville combine l’eau du fleuve, les eaux usées traitées pour arroser les espaces verts et la pluie recueillie sur les toits publics. Les fuites sont repérées et réparées vite ; un tarif social garantit l’eau de base à chaque foyer."
+          }
+        },
+        "levers": [
+          "Réduire les pertes du réseau et diversifier les ressources en eau.",
+          "Garantir un tarif social de l’eau pour les ménages des quartiers périphériques."
+        ]
+      },
+      {
+        "id": "energie",
+        "number": "04",
+        "title": "Énergies renouvelables",
+        "question": "À qui profitera le soleil et le vent de la côte mauritanienne ?",
+        "facts": [
+          {
+            "id": "nk-energie-solaire",
+            "text": "Selon l’IRENA (2015), la centrale solaire photovoltaïque Cheikh Zayed (15 MW crête), mise en service à Nouakchott en 2013, fournissait alors 7 % de l’électricité de la capitale. Un parc éolien de 30 MW, financé par l’État et le Fonds arabe pour le développement économique et social, y était en construction depuis 2014.",
+            "sources": [
+              {
+                "label": "IRENA (2015) : Renewables Readiness Assessment, Mauritanie",
+                "url": "https://www.irena.org/-/media/Files/IRENA/RRA/Country-Report/IRENA_RRA_Mauritania_EN_2015.pdf",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "id": "nk-energie-acces",
+            "text": "En 2024, 52,2 % de la population mauritanienne avait accès à l’électricité, contre 49 % en 2022 (Banque mondiale).",
+            "sources": [
+              {
+                "label": "Banque mondiale, Indicateurs du développement dans le monde : accès à l’électricité, Mauritanie (données)",
+                "url": "https://api.worldbank.org/v2/country/MRT/indicator/EG.ELC.ACCS.ZS?format=json&mrv=3",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          }
+        ],
+        "futures": {
+          "preoccupant": {
+            "id": "energie-preoccupant",
+            "kind": "preoccupant",
+            "fiction": true,
+            "title": "Le courant pour quelques-uns",
+            "text": "Les coupures rythment les journées chaudes. Les périphéries s’éclairent encore au groupe électrogène, tandis que l’électricité verte produite sur la côte part à l’export sans profiter aux habitants."
+          },
+          "resilient": {
+            "id": "energie-resilient",
+            "kind": "resilient",
+            "fiction": true,
+            "title": "Le soleil d’abord pour la ville",
+            "text": "Toits solaires sur les écoles et les marchés, stockage de quartier, réseau étendu jusqu’aux dernières maisons des périphéries. Les grands projets d’export financent aussi la formation de techniciennes et techniciens locaux."
+          }
+        },
+        "levers": [
+          "Raccorder en priorité les quartiers non desservis, notamment par des mini-réseaux solaires.",
+          "Lier les grands projets énergétiques à des retombées locales : emplois, formation, électricité."
+        ]
+      },
+      {
+        "id": "transport",
+        "number": "05",
+        "title": "Transport durable",
+        "question": "Comment traverser une ville qui s’étale, quand la plupart des gens marchent ?",
+        "facts": [
+          {
+            "id": "nk-transport-taxis",
+            "text": "À Nouakchott, les taxis collectifs assurent près de 90 % des déplacements en transport collectif, et plus de la moitié des actifs se rendent au travail à pied (Banque mondiale, 2021).",
+            "sources": [
+              {
+                "label": "Banque mondiale (2021) : Mauritania Transport Policy Note",
+                "url": "https://documents1.worldbank.org/curated/en/878001625140712976/pdf/Mauritania-Transport-Policy-Note.pdf",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "id": "nk-transport-pmud",
+            "text": "Le projet ARENDDRE, soutenu par l’Union européenne de 2020 à 2024, a notamment accompagné l’élaboration du plan de mobilité urbaine durable de Nouakchott.",
+            "sources": [
+              {
+                "label": "Délégation de l’Union européenne en Mauritanie : projet ARENDDRE",
+                "url": "https://www.eeas.europa.eu/delegations/mauritania/arenddre-support-nouakchott-region-resilient-and-equitable-sustainable-development_en",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          }
+        ],
+        "futures": {
+          "preoccupant": {
+            "id": "transport-preoccupant",
+            "kind": "preoccupant",
+            "fiction": true,
+            "title": "Des heures pour aller travailler",
+            "text": "Les embouteillages grandissent à mesure que la ville s’étale. Marcher sous la chaleur, sans trottoir ni ombre, reste le seul choix de beaucoup ; les quartiers lointains vivent à des heures des emplois."
+          },
+          "resilient": {
+            "id": "transport-resilient",
+            "kind": "resilient",
+            "fiction": true,
+            "title": "La ville à l’ombre",
+            "text": "Des lignes de bus rapides relient les périphéries au centre, et les taxis collectifs, organisés, assurent les derniers kilomètres. Rues ombragées, trottoirs continus et pistes cyclables rendent la marche sûre."
+          }
+        },
+        "levers": [
+          "Organiser et relier le transport collectif existant plutôt que le remplacer.",
+          "Aménager trottoirs, traversées et ombre pour les piétons, majoritaires."
+        ]
+      },
+      {
+        "id": "dechets",
+        "number": "06",
+        "title": "Gestion des déchets",
+        "question": "Où vont les déchets d’une ville qui grandit plus vite que ses services ?",
+        "facts": [
+          {
+            "id": "nk-dechets-acces",
+            "text": "Selon une étude publiée en 2024 dans la revue Data & Policy, qui s’appuie sur une enquête de la JICA de 2018, 75,6 % des chefs de ménage de Nouakchott n’avaient pas accès aux services de gestion des déchets.",
+            "sources": [
+              {
+                "label": "Ebnou Abdem et al., Data & Policy (Cambridge University Press, 2024) : accès à la gestion des déchets à Nouakchott",
+                "url": "https://www.cambridge.org/core/product/D24D39C8D10E1DB63FE8CCB5F67E1E1D",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "id": "nk-dechets-operateurs",
+            "text": "La même étude indique que, depuis juillet 2016, quatre opérateurs privés se partagent la collecte et le transport des déchets de la ville.",
+            "sources": [
+              {
+                "label": "Ebnou Abdem et al., Data & Policy (Cambridge University Press, 2024) : accès à la gestion des déchets à Nouakchott",
+                "url": "https://www.cambridge.org/core/product/D24D39C8D10E1DB63FE8CCB5F67E1E1D",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          }
+        ],
+        "futures": {
+          "preoccupant": {
+            "id": "dechets-preoccupant",
+            "kind": "preoccupant",
+            "fiction": true,
+            "title": "La ville sous le plastique",
+            "text": "Les sacs plastiques s’accrochent aux clôtures et bouchent les rares canalisations ; les dépôts sauvages brûlent en lisière des quartiers. À chaque inondation, les déchets se répandent dans les rues."
+          },
+          "resilient": {
+            "id": "dechets-resilient",
+            "kind": "resilient",
+            "fiction": true,
+            "title": "Rien ne se perd",
+            "text": "Chaque quartier a son point de collecte et ses récupératrices et récupérateurs reconnus, équipés et payés. Le tri à la source alimente des ateliers de recyclage ; les déchets organiques deviennent compost pour les maraîchers."
+          }
+        },
+        "levers": [
+          "Étendre la collecte en priorité aux quartiers aujourd’hui non desservis.",
+          "Reconnaître et équiper les récupérateurs informels au sein d’une filière de recyclage."
+        ]
+      },
+      {
+        "id": "urbanisme",
+        "number": "07",
+        "title": "Développement urbain",
+        "question": "Une capitale née d’une bourgade peut-elle choisir sa forme ?",
+        "facts": [
+          {
+            "id": "nk-urbanisme-origine",
+            "text": "Instituée capitale administrative en 1957, Nouakchott ne comptait alors que 500 habitants. À partir des années 1970, la sécheresse et l’exode rural ont entraîné une urbanisation galopante (Gret).",
+            "sources": [
+              {
+                "label": "Gret : étude de cas, restructuration de la kebbé d’El Mina à Nouakchott",
+                "url": "https://gret.org/wp-content/uploads/2021/12/Experience-Mauritanie_VF.pdf",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "id": "nk-urbanisme-recensement",
+            "text": "Au recensement général de 2023, Nouakchott abritait 29,4 % de la population totale de la Mauritanie (ANSADE).",
+            "sources": [
+              {
+                "label": "ANSADE : dépliant RGPH 2023, résultats prioritaires (copie hébergée par le centre Rachad)",
+                "url": "https://centre-rachad.org/wp-content/uploads/2024/10/Depliant-RGPH5_vf.pdf",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "id": "nk-urbanisme-kebba",
+            "text": "Les quartiers irréguliers de Nouakchott sont appelés « kebba », en référence aux dépotoirs proches de la ville, ou « gazra », littéralement « pris de force ». Vers 2000, environ 300 000 personnes y vivaient selon l’estimation citée par P. Tanguy (2003).",
+            "sources": [
+              {
+                "label": "P. Tanguy, Insaniyat (CRASC, 2003) : L’urbanisation irrégulière à Nouakchott, 1960-2000",
+                "url": "https://insaniyat.crasc.dz/en/article/lurbanisation-irreguliere-a-nouakchott-1960-2000-linstitution-de-la-norme-legal-illegal",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          }
+        ],
+        "futures": {
+          "preoccupant": {
+            "id": "urbanisme-preoccupant",
+            "kind": "preoccupant",
+            "fiction": true,
+            "title": "L’étalement sans fin",
+            "text": "La ville s’étend sur le sable, loin des réseaux d’eau et d’électricité. De nouveaux lotissements sortent de terre en zone inondable ; chaque extension coûte plus cher à desservir."
+          },
+          "resilient": {
+            "id": "urbanisme-resilient",
+            "kind": "resilient",
+            "fiction": true,
+            "title": "La ville des courtes distances",
+            "text": "La ville se densifie autour de centres de quartier : école, marché et santé à distance de marche. Les quartiers irréguliers sont régularisés avec leurs habitants, et aucun lotissement n’est ouvert en zone inondable."
+          }
+        },
+        "levers": [
+          "Régulariser et équiper les quartiers existants avant d’en ouvrir de nouveaux.",
+          "Associer les habitants à la restructuration de leur quartier."
+        ]
+      },
+      {
+        "id": "numerique",
+        "number": "08",
+        "title": "Inclusion numérique",
+        "question": "Une ville connectée l’est-elle pour tout le monde ?",
+        "facts": [
+          {
+            "id": "nk-numerique-usage",
+            "text": "En 2024, 45,8 % de la population mauritanienne utilisait Internet (Banque mondiale, d’après l’Union internationale des télécommunications).",
+            "sources": [
+              {
+                "label": "Banque mondiale, d’après l’UIT : personnes utilisant Internet, Mauritanie (données)",
+                "url": "https://api.worldbank.org/v2/country/MRT/indicator/IT.NET.USER.ZS?format=json&mrv=3",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          },
+          {
+            "id": "nk-numerique-cable",
+            "text": "La Mauritanie dépend du câble sous-marin ACE pour plus de 90 % de son trafic Internet international ; un incident sur ce câble, le 6 juin 2024, a provoqué une coupure quasi totale d’Internet dans le pays (Banque mondiale, 2025).",
+            "sources": [
+              {
+                "label": "Banque mondiale (mars 2025) : Mauritania Digital Economy Country Assessment",
+                "url": "https://documents1.worldbank.org/curated/en/099062725084035551/pdf/P502279-04508ee8-cc50-4689-a658-d9aa34c3dd1a.pdf",
+                "consultedOn": "2026-12-03",
+                "verification": "page-lue"
+              }
+            ]
+          }
+        ],
+        "futures": {
+          "preoccupant": {
+            "id": "numerique-preoccupant",
+            "kind": "preoccupant",
+            "fiction": true,
+            "title": "Une ville coupée en deux",
+            "text": "Une partie de la ville vit en ligne, l’autre attend. Les démarches passent au numérique sans guichet de repli ; quand la connexion tombe, écoles, banques et hôpitaux s’arrêtent ensemble."
+          },
+          "resilient": {
+            "id": "numerique-resilient",
+            "kind": "resilient",
+            "fiction": true,
+            "title": "Connectée et accueillante",
+            "text": "Des liaisons de secours sécurisent la connexion du pays. Bibliothèques et maisons de quartier prêtent du matériel et forment aux usages ; chaque service public en ligne garde un guichet humain et parle les langues de ses habitants."
+          }
+        },
+        "levers": [
+          "Diversifier les routes Internet internationales du pays.",
+          "Former aux usages numériques et garder un accès humain aux services publics."
+        ]
+      }
+    ],
+    "futureLabel": {
+      "preoccupant": "Futur préoccupant — fiction",
+      "resilient": "Futur résilient — fiction"
+    },
+    "futureSubtitle": {
+      "preoccupant": "Si rien ne change",
+      "resilient": "Si les bonnes décisions sont prises"
+    },
+    "presets": [
+      {
+        "id": "digue",
+        "name": "Tout pour la digue",
+        "description": "Tout le budget contre la mer : la ville est protégée, mais rien d’autre ne progresse.",
+        "plan": {
+          "solaire": 0,
+          "transports": 0,
+          "cotiere": 100,
+          "eau": 0,
+          "recyclage": 0,
+          "numerique": 0
+        }
+      },
+      {
+        "id": "equilibre",
+        "name": "Plan équilibré",
+        "description": "Une protection suffisante contre la mer et un peu de chaque investissement.",
+        "plan": {
+          "solaire": 15,
+          "transports": 15,
+          "cotiere": 25,
+          "eau": 20,
+          "recyclage": 10,
+          "numerique": 15
+        }
+      },
+      {
+        "id": "connectee",
+        "name": "Ville connectée",
+        "description": "Transports et écoles d’abord, sans protection côtière.",
+        "plan": {
+          "solaire": 15,
+          "transports": 35,
+          "cotiere": 0,
+          "eau": 10,
+          "recyclage": 5,
+          "numerique": 35
+        }
+      },
+      {
+        "id": "oasis",
+        "name": "Oasis solaire",
+        "description": "Le soleil alimente le dessalement ; la côte reste peu protégée.",
+        "plan": {
+          "solaire": 40,
+          "transports": 5,
+          "cotiere": 10,
+          "eau": 35,
+          "recyclage": 10,
+          "numerique": 0
+        }
+      }
+    ],
+    "hints": {
+      "solaire": "Centrales et toits solaires pour une ville très ensoleillée.",
+      "transports": "Bus rapides et lignes reliant les quartiers périphériques au centre.",
+      "cotiere": "Cordon dunaire restauré, digues et drainage contre la mer.",
+      "eau": "Réseau, stockage, dessalement et assainissement.",
+      "recyclage": "Collecte, tri et valorisation des déchets.",
+      "numerique": "Écoles connectées, formation des jeunes et des enseignants."
+    },
+    "assumptions": [
+      "Simulation pédagogique fictive : les coefficients sont des hypothèses simplifiées, pas des données scientifiques ni une prévision.",
+      "Chaque dimension part de 15 et gagne des points selon les investissements, avec des rendements décroissants au-delà de 25 puis de 50 points.",
+      "Sous 15 points de protection côtière, la résilience est plafonnée à 35 : la ville reste exposée à la submersion.",
+      "Sous 10 points de gestion de l'eau, la qualité de vie est plafonnée à 50 : les pénuries pèsent sur le quotidien.",
+      "Sous ce même seuil, les inondations coûtent 8 points d'économie et 6 points de qualité de vie (dégâts, routes coupées).",
+      "Deux synergies : solaire + eau (dessalement), transports + éducation numérique (accès aux écoles et aux emplois).",
+      "Chaque dimension est bornée entre 0 et 100. Il n’existe volontairement aucun score global.",
+      "Le climat, la démographie, les coûts réels, la gouvernance et les imprévus ne sont pas modélisés."
+    ]
+  },
+  "lab": {
+    "missions": [
+      {
+        "id": "planete",
+        "title": "Planète vivante",
+        "statement": "Obtenez un climat et une biodiversité très solides sans renoncer à l’innovation : la nature se protège aussi avec des outils.",
+        "criteria": [
+          {
+            "indicator": "climate",
+            "min": 75
+          },
+          {
+            "indicator": "bio",
+            "min": 75
+          },
+          {
+            "indicator": "innov",
+            "min": 35
+          }
+        ],
+        "hint": "Énergie propre et Environnement portent le climat ; la biodiversité réclame surtout de l’Environnement. Une petite part de Technologie suffit pour l’innovation, au-delà elle pèse sur le vivant.",
+        "success": "Réussi : vous avez protégé le vivant tout en gardant un minimum d’innovation. Le prix : des leviers comme l’Éducation ou la Santé ont reçu moins. Il existe plusieurs façons d’y arriver, avec plus ou moins d’énergie et de technologie."
+      },
+      {
+        "id": "eau",
+        "title": "L’eau pour tous",
+        "statement": "Assurez un accès à l’eau très solide sans effondrer la santé ni la biodiversité : irriguer ne doit pas assécher le reste.",
+        "criteria": [
+          {
+            "indicator": "water",
+            "min": 75
+          },
+          {
+            "indicator": "health",
+            "min": 55
+          },
+          {
+            "indicator": "bio",
+            "min": 35
+          }
+        ],
+        "hint": "Eau & agriculture est le levier le plus efficace pour l’eau et aide aussi la santé. Un peu d’Énergie propre ou de Technologie complète l’accès ; trop de Technologie fait chuter la biodiversité.",
+        "success": "Réussi : l’eau est assurée sans sacrifier la santé ni le vivant. Remarquez que plusieurs répartitions mènent ici : l’eau seule ne suffit pas, c’est l’équilibre entre les leviers qui compte."
+      },
+      {
+        "id": "sante",
+        "title": "Santé résiliente",
+        "statement": "Atteignez une santé publique très solide, sans laisser l’eau, la cohésion ou le climat s’effondrer : un système de soins ne tient pas seul.",
+        "criteria": [
+          {
+            "indicator": "health",
+            "min": 75
+          },
+          {
+            "indicator": "water",
+            "min": 45
+          },
+          {
+            "indicator": "social",
+            "min": 45
+          },
+          {
+            "indicator": "climate",
+            "min": 35
+          }
+        ],
+        "hint": "La santé dépend de Santé, mais aussi de l’eau potable. Un peu d’Éducation soutient la cohésion, un peu d’Énergie propre ou d’Environnement garde le climat hors de la zone fragile.",
+        "success": "Réussi : la santé est solide et les autres fondations tiennent. Vous pouvez y parvenir en finançant la Santé directement ou en passant par l’eau ; dans les deux cas, d’autres domaines ont reçu moins."
+      },
+      {
+        "id": "inclusion",
+        "title": "Un savoir pour tous",
+        "statement": "Faites progresser la cohésion et l’innovation sans sacrifier l’environnement : le savoir et la technologie ne doivent pas se payer par le climat ou le vivant.",
+        "criteria": [
+          {
+            "indicator": "social",
+            "min": 65
+          },
+          {
+            "indicator": "innov",
+            "min": 55
+          },
+          {
+            "indicator": "bio",
+            "min": 50
+          },
+          {
+            "indicator": "climate",
+            "min": 50
+          }
+        ],
+        "hint": "L’Éducation nourrit à la fois la cohésion et l’innovation. La Technologie fait monter l’innovation mais pénalise climat et biodiversité au-delà de 20 à 30 unités : gardez de l’Environnement ou de l’Énergie propre pour compenser.",
+        "success": "Réussi : savoir, innovation et environnement progressent ensemble. C’est un équilibre étroit, et plusieurs combinaisons le permettent ; l’éducation y joue un rôle central."
+      }
+    ],
+    "presets": [
+      {
+        "name": "Équilibre",
+        "alloc": {
+          "sante": 15,
+          "education": 20,
+          "energie": 20,
+          "eau": 15,
+          "tech": 10,
+          "env": 20
+        }
+      },
+      {
+        "name": "Tout technologique",
+        "alloc": {
+          "sante": 10,
+          "education": 10,
+          "energie": 15,
+          "eau": 5,
+          "tech": 55,
+          "env": 5
+        }
+      },
+      {
+        "name": "Sobriété verte",
+        "alloc": {
+          "sante": 15,
+          "education": 15,
+          "energie": 20,
+          "eau": 20,
+          "tech": 0,
+          "env": 30
+        }
+      }
+    ],
+    "assumptions": [
+      "Modèle fictif et pédagogique : les coefficients sont des hypothèses simplifiées, pas des données scientifiques.",
+      "Chaque indicateur part d’un niveau de base puis gagne des points par unité investie dans chaque levier.",
+      "Deux indicateurs (stabilité climatique, biodiversité) subissent une pénalité si la technologie dépasse un seuil.",
+      "Chaque indicateur est borné entre 0 et 100. Il n’existe volontairement aucun score global unique.",
+      "Les effets à long terme, les interactions entre régions et les imprévus ne sont pas modélisés."
+    ]
+  }
+}

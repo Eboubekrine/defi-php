@@ -1,0 +1,452 @@
+[
+  {
+    "profile": "desktop",
+    "route": "/",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/musee",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/salles/gaia",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/salles/humania",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/exposition/grande-muraille-verte",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/flux",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/labo",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/terre",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/archives-humaines",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/capsule",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/passeport",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/final",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/catalogue",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/batisseurs",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/nouakchott-2046",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "desktop",
+    "route": "/inexistante",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/musee",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/salles/gaia",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/salles/humania",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/exposition/grande-muraille-verte",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/flux",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/labo",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/terre",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/archives-humaines",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/capsule",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/passeport",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/final",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/catalogue",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/batisseurs",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/nouakchott-2046",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "tablet",
+    "route": "/inexistante",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/musee",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/salles/gaia",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/salles/humania",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/exposition/grande-muraille-verte",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/flux",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/labo",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/terre",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/archives-humaines",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/capsule",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/passeport",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/final",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/catalogue",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/batisseurs",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/nouakchott-2046",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "mobile",
+    "route": "/inexistante",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/musee",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/salles/gaia",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/salles/humania",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/exposition/grande-muraille-verte",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/flux",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/labo",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/terre",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/archives-humaines",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/capsule",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/passeport",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/final",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/catalogue",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/batisseurs",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/nouakchott-2046",
+    "status": 200,
+    "overflowX": 0,
+    "console": []
+  },
+  {
+    "profile": "narrow",
+    "route": "/inexistante",
+    "status": 404,
+    "overflowX": 0,
+    "console": [
+      "error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  }
+]

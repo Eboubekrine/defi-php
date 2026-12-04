@@ -1,0 +1,154 @@
+[
+  {
+    "route": "/",
+    "violations": []
+  },
+  {
+    "route": "/musee",
+    "violations": []
+  },
+  {
+    "route": "/flux",
+    "violations": []
+  },
+  {
+    "route": "/labo",
+    "violations": []
+  },
+  {
+    "route": "/terre",
+    "violations": []
+  },
+  {
+    "route": "/archives-humaines",
+    "violations": []
+  },
+  {
+    "route": "/capsule",
+    "violations": []
+  },
+  {
+    "route": "/passeport",
+    "violations": []
+  },
+  {
+    "route": "/final",
+    "violations": []
+  },
+  {
+    "route": "/catalogue",
+    "violations": []
+  },
+  {
+    "route": "/batisseurs",
+    "violations": []
+  },
+  {
+    "route": "/nouakchott-2046",
+    "violations": []
+  },
+  {
+    "route": "/salles/gaia",
+    "violations": []
+  },
+  {
+    "route": "/salles/energia",
+    "violations": []
+  },
+  {
+    "route": "/salles/vita",
+    "violations": []
+  },
+  {
+    "route": "/salles/nexus",
+    "violations": []
+  },
+  {
+    "route": "/salles/humania",
+    "violations": []
+  },
+  {
+    "route": "/salles/aqua",
+    "violations": []
+  },
+  {
+    "route": "/exposition/grande-muraille-verte",
+    "violations": []
+  },
+  {
+    "route": "/exposition/cadre-kunming-montreal",
+    "violations": []
+  },
+  {
+    "route": "/exposition/canopee-sahelienne",
+    "violations": []
+  },
+  {
+    "route": "/exposition/accord-de-paris",
+    "violations": []
+  },
+  {
+    "route": "/exposition/ignition-fusion",
+    "violations": []
+  },
+  {
+    "route": "/exposition/hydrogene-nouakchott",
+    "violations": []
+  },
+  {
+    "route": "/exposition/crispr",
+    "violations": []
+  },
+  {
+    "route": "/exposition/vaccins-arnm",
+    "violations": []
+  },
+  {
+    "route": "/exposition/vaccin-paludisme",
+    "violations": []
+  },
+  {
+    "route": "/exposition/diagnostic-universel",
+    "violations": []
+  },
+  {
+    "route": "/exposition/m-pesa",
+    "violations": []
+  },
+  {
+    "route": "/exposition/rgpd",
+    "violations": []
+  },
+  {
+    "route": "/exposition/cryptographie-post-quantique",
+    "violations": []
+  },
+  {
+    "route": "/exposition/bouclier-citoyen",
+    "violations": []
+  },
+  {
+    "route": "/exposition/khan-academy",
+    "violations": []
+  },
+  {
+    "route": "/exposition/odd-2030",
+    "violations": []
+  },
+  {
+    "route": "/exposition/universite-sahel",
+    "violations": []
+  },
+  {
+    "route": "/exposition/droit-eau",
+    "violations": []
+  },
+  {
+    "route": "/exposition/day-zero",
+    "violations": []
+  },
+  {
+    "route": "/exposition/oasis-atmospheriques",
+    "violations": []
+  }
+]

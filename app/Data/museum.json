@@ -1,0 +1,994 @@
+{
+  "rooms": [
+    {
+      "slug": "gaia",
+      "name": "GAÏA",
+      "domain": "Environnement & biodiversité",
+      "tagline": "La mémoire des forêts, des sols et du vivant.",
+      "intro": "Dans la salle GAÏA, les murs respirent. Ici sont conservées les décisions qui ont permis au vivant de reprendre sa place — et les futurs où les déserts redeviennent des corridors de vie.",
+      "accent": "#86C26B",
+      "image": "/images/room-gaia.webp",
+      "imageAlt": "Passerelle vitrée traversant une forêt tropicale sous une voûte de béton, où des visiteurs marchent parmi de grands arbres",
+      "imageKind": "generated",
+      "imageNote": "Illustration générée",
+      "coords": "17.24°N · 15.61°O",
+      "motif": "contours",
+      "story": {
+        "quote": "On ne plante pas un arbre pour soi. On le plante pour quelqu'un qu'on ne rencontrera jamais.",
+        "author": "Aïssata, 62 ans",
+        "role": "Gardienne de pépinière, Grande Muraille Verte (témoignage fictif)",
+        "fictional": true
+      },
+      "actions": [
+        "Participer à un inventaire participatif de biodiversité dans votre quartier.",
+        "Remplacer une pelouse par des plantes locales mellifères.",
+        "Soutenir une association de reboisement locale ou sahélienne."
+      ]
+    },
+    {
+      "slug": "energia",
+      "name": "ENERGIA",
+      "domain": "Énergies propres",
+      "tagline": "Capturer la lumière, apprivoiser les étoiles.",
+      "intro": "ENERGIA brille d'une lumière d'ambre. Elle raconte comment l'humanité a commencé à se libérer du charbon et du pétrole — et comment le soleil du Sahara pourrait éclairer des continents entiers.",
+      "accent": "#F2A541",
+      "image": "/images/room-energia.webp",
+      "imageAlt": "Grande sculpture suspendue faite de panneaux solaires autour d’un soleil lumineux, devant une baie vitrée ouverte sur un désert et une centrale solaire",
+      "imageKind": "generated",
+      "imageNote": "Illustration générée",
+      "coords": "20.94°N · 17.03°O",
+      "motif": "rays",
+      "story": {
+        "quote": "Mon grand-père vendait du charbon. Ma fille installe des panneaux solaires. Moi, je suis le pont entre les deux.",
+        "author": "Moussa, 41 ans",
+        "role": "Technicien en reconversion, Nouadhibou (témoignage fictif)",
+        "fictional": true
+      },
+      "actions": [
+        "Mesurer et réduire la consommation électrique de votre établissement.",
+        "Éteindre les appareils en veille : jusqu’à 10 % d’économie sur la facture.",
+        "Proposer un projet solaire participatif à votre commune."
+      ]
+    },
+    {
+      "slug": "vita",
+      "name": "VITA",
+      "domain": "Santé & médecine",
+      "tagline": "Réécrire le code du vivant pour soigner.",
+      "intro": "VITA est une salle silencieuse, baignée d'une lumière turquoise. On y découvre les percées qui ont transformé la médecine — et les soins de demain, accessibles à tous, partout.",
+      "accent": "#2EC4B6",
+      "image": "/images/room-vita.webp",
+      "imageAlt": "Double hélice d’ADN lumineuse de grande taille dans une salle sombre, observée par quatre visiteurs en silhouette",
+      "imageKind": "generated",
+      "imageNote": "Illustration générée",
+      "coords": "48.84°N · 2.31°E",
+      "motif": "helix",
+      "story": {
+        "quote": "Un vaccin ne protège personne tant qu’il reste dans un réfrigérateur. Le dernier kilomètre, ce sont des gens qui le font.",
+        "author": "Awa, 38 ans",
+        "role": "Infirmière communautaire, Kaédi (témoignage fictif)",
+        "fictional": true
+      },
+      "actions": [
+        "Vérifier et mettre à jour votre carnet de vaccination.",
+        "Se former aux gestes de premiers secours (PSC1 ou équivalent).",
+        "Devenir donneur de sang ou de moelle osseuse."
+      ]
+    },
+    {
+      "slug": "nexus",
+      "name": "NEXUS",
+      "domain": "Technologie & cybersécurité",
+      "tagline": "Des réseaux qui relient sans enfermer.",
+      "intro": "NEXUS est tissée de fibres lumineuses. Elle conserve l'histoire d'un monde devenu connecté — et la manière dont l'humanité a appris à protéger ses données, sa vie privée et sa liberté.",
+      "accent": "#6EA8FE",
+      "image": "/images/room-nexus.webp",
+      "imageAlt": "Réseau de fibres lumineuses cyan suspendu au plafond d’une grande salle sombre, regardé par une visiteuse",
+      "imageKind": "generated",
+      "imageNote": "Illustration générée",
+      "coords": "1.29°S · 36.82°E",
+      "motif": "mesh",
+      "story": {
+        "quote": "Sécuriser un réseau, c’est protéger des personnes. Derrière chaque mot de passe, il y a une vie.",
+        "author": "Lina, 19 ans",
+        "role": "Étudiante en cybersécurité, Nuit de l’Info (témoignage fictif)",
+        "fictional": true
+      },
+      "actions": [
+        "Activer l’authentification à deux facteurs sur vos comptes principaux.",
+        "Utiliser un gestionnaire de mots de passe.",
+        "Aider une personne âgée à reconnaître les tentatives d’hameçonnage."
+      ]
+    },
+    {
+      "slug": "humania",
+      "name": "HUMANIA",
+      "domain": "Société, éducation & solidarité",
+      "tagline": "Le progrès n'existe que s'il est partagé.",
+      "intro": "HUMANIA est la salle la plus chaleureuse du musée. Elle rappelle que les plus grandes inventions sont parfois des idées simples : apprendre ensemble, s'entraider, ne laisser personne de côté.",
+      "accent": "#C8734A",
+      "image": "/images/room-humania.webp",
+      "imageAlt": "Visiteurs de tous âges réunis autour d’une table tactile dorée affichant une carte du monde, sous des arches de bois éclairées",
+      "imageKind": "generated",
+      "imageNote": "Illustration générée",
+      "coords": "18.08°N · 15.97°O",
+      "motif": "circles",
+      "story": {
+        "quote": "Quand un enfant apprend à lire, c'est tout un village qui gagne des yeux.",
+        "author": "Mariem, 47 ans",
+        "role": "Institutrice à Atar, Mauritanie (témoignage fictif)",
+        "fictional": true
+      },
+      "actions": [
+        "Proposer une heure de tutorat bénévole par semaine.",
+        "Partager vos compétences dans une ressource éducative libre.",
+        "Rejoindre une association de solidarité intergénérationnelle."
+      ]
+    },
+    {
+      "slug": "aqua",
+      "name": "AQUA",
+      "domain": "Eau & agriculture",
+      "tagline": "Chaque goutte est une archive.",
+      "intro": "AQUA reflète la lumière comme une oasis. On y retrace la reconnaissance de l'eau comme droit humain, les crises évitées de justesse et les fermes de demain qui cultivent avec presque rien.",
+      "accent": "#3FA7D6",
+      "image": "/images/room-aqua.webp",
+      "imageAlt": "Bassins d’eau reflétant des tours de culture verticales éclairées de turquoise dans une salle de musée",
+      "imageKind": "generated",
+      "imageNote": "Illustration générée",
+      "coords": "33.92°S · 18.42°E",
+      "motif": "waves",
+      "story": {
+        "quote": "Nous avons appris à compter l’eau comme on compte l’argent. Puis à la partager comme on partage le pain.",
+        "author": "Thandi, 35 ans",
+        "role": "Habitante du Cap, crise de 2018 (témoignage fictif)",
+        "fictional": true
+      },
+      "actions": [
+        "Réparer une fuite : un robinet qui goutte gaspille jusqu’à 120 L par jour.",
+        "Récupérer l’eau de pluie pour l’arrosage.",
+        "Privilégier des produits locaux et de saison."
+      ]
+    }
+  ],
+  "archives": [
+    {
+      "id": "grande-muraille-verte",
+      "room": "gaia",
+      "year": 2007,
+      "title": "La Grande Muraille Verte",
+      "status": "historique",
+      "place": "Sahel, de Dakar à Djibouti",
+      "country": "Mauritanie",
+      "continent": "Afrique",
+      "lat": 17.5,
+      "lon": -13.5,
+      "summary": "Lancée en 2007 par l'Union africaine, l'initiative vise à restaurer les terres dégradées dans plus de vingt pays africains, dont la Mauritanie.",
+      "problem": "La désertification menace la sécurité alimentaire et pousse à l’exode des populations rurales.",
+      "discovery": "Plutôt qu'un simple mur d'arbres, la Grande Muraille Verte est conçue comme une mosaïque de pratiques de restauration des terres adaptées à chaque territoire.",
+      "mechanism": [
+        "Restauration des terres dégradées, adaptée à chaque territoire.",
+        "Mise en œuvre coordonnée entre les États africains participants."
+      ],
+      "contributors": "Union africaine, États africains participants, agriculteurs, coopératives et partenaires techniques dont la CNULCD.",
+      "impact": "L’objectif affiché est de restaurer 100 millions d’hectares de terres dégradées d’ici 2030 ; les résultats varient selon les pays et l’objectif reste un immense défi.",
+      "actions": [
+        "Soutenir une coopérative sahélienne.",
+        "S’informer sur la désertification."
+      ],
+      "related": [
+        "canopee-sahelienne",
+        "cadre-kunming-montreal",
+        "oasis-atmospheriques"
+      ],
+      "sources": [
+        {
+          "label": "CNULCD — Great Green Wall Initiative",
+          "url": "https://www.unccd.int/our-work/ggwi",
+          "consultedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "cadre-kunming-montreal",
+      "room": "gaia",
+      "year": 2022,
+      "title": "Le cadre mondial de Kunming-Montréal",
+      "status": "historique",
+      "place": "Montréal, COP15",
+      "country": "Canada",
+      "continent": "Amériques",
+      "lat": 45.5,
+      "lon": -73.57,
+      "summary": "Les Parties à la Convention sur la diversité biologique adoptent en décembre 2022, à la COP15, un cadre mondial dont l’objectif « 30x30 » : conserver au moins 30 % des terres, eaux intérieures, zones côtières et marines d’ici 2030.",
+      "problem": "Selon l’IPBES (2019), environ un million d’espèces sont menacées d’extinction.",
+      "discovery": "Un cadre commun, avec 23 cibles pour 2030, dont le fameux objectif « 30x30 ».",
+      "mechanism": [
+        "Au moins 30 % des zones terrestres, côtières et marines conservées et gérées efficacement (cible 3).",
+        "Au moins 30 % des écosystèmes dégradés en restauration effective (cible 2).",
+        "Reconnaissance et respect des droits des peuples autochtones et des communautés locales."
+      ],
+      "contributors": "Parties à la Convention sur la diversité biologique, peuples autochtones, ONG.",
+      "impact": "Le cadre fixe 23 cibles pour 2030 ; leur mise en œuvre dépend des politiques nationales.",
+      "actions": [
+        "Participer à un comptage d’oiseaux ou d’insectes."
+      ],
+      "related": [
+        "grande-muraille-verte",
+        "canopee-sahelienne"
+      ],
+      "sources": [
+        {
+          "label": "CBD — Kunming-Montreal GBF",
+          "url": "https://www.cbd.int/gbf",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "CBD — Texte final du cadre (cibles 2 et 3)",
+          "url": "https://www.cbd.int/article/cop15-final-text-kunming-montreal-gbf-221222",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "IPBES — Évaluation mondiale (communiqué du 6 mai 2019)",
+          "url": "https://www.ipbes.net/news/Media-Release-Global-Assessment",
+          "consultedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "canopee-sahelienne",
+      "room": "gaia",
+      "year": 2041,
+      "title": "La Canopée sahélienne",
+      "status": "fiction",
+      "place": "Corridor Kaédi — Niamey",
+      "country": "Mauritanie",
+      "continent": "Afrique",
+      "lat": 16.15,
+      "lon": -13.5,
+      "summary": "Scénario imaginé : la Grande Muraille Verte devient un corridor écologique continu, suivi par des capteurs citoyens.",
+      "problem": "Les projets de reboisement échouaient souvent faute de suivi : les jeunes arbres mouraient sans que personne ne le sache.",
+      "discovery": "Un réseau de capteurs solaires à bas coût, entretenu par les écoles, signale en temps réel les parcelles en stress hydrique.",
+      "mechanism": [
+        "Capteurs d’humidité open source fabriqués localement.",
+        "Alertes SMS envoyées aux familles gardiennes.",
+        "Données ouvertes partagées entre pays du Sahel."
+      ],
+      "contributors": "Élèves, gardiennes de pépinières, ingénieurs du Sahel (scénario fictif).",
+      "impact": "Dans ce futur possible, le taux de survie des plantations passe de 20 % à 80 %.",
+      "actions": [
+        "Apprendre les bases de l’électronique open source."
+      ],
+      "related": [
+        "grande-muraille-verte",
+        "bouclier-citoyen"
+      ]
+    },
+    {
+      "id": "accord-de-paris",
+      "room": "energia",
+      "year": 2015,
+      "title": "L'Accord de Paris",
+      "status": "historique",
+      "place": "Paris, COP21",
+      "country": "France",
+      "continent": "Europe",
+      "lat": 48.86,
+      "lon": 2.35,
+      "summary": "Les 196 Parties adoptent, le 12 décembre 2015, un accord visant à contenir le réchauffement bien en dessous de 2 °C et à poursuivre les efforts pour le limiter à 1,5 °C.",
+      "problem": "Les émissions de gaz à effet de serre continuaient d’augmenter sans cadre universel commun.",
+      "discovery": "Un accord universel fondé sur des contributions déterminées au niveau national, mises à jour selon un cycle de cinq ans.",
+      "mechanism": [
+        "Contributions déterminées au niveau national (CDN).",
+        "Bilan mondial tous les cinq ans.",
+        "Soutien financier aux pays en développement."
+      ],
+      "contributors": "196 Parties (195 États et l’Union européenne), diplomates, scientifiques, société civile.",
+      "impact": "Il fixe le cadre des engagements climatiques nationaux ; la transformation des systèmes énergétiques reste à accomplir.",
+      "actions": [
+        "Calculer votre empreinte carbone."
+      ],
+      "related": [
+        "ignition-fusion",
+        "hydrogene-nouakchott",
+        "odd-2030"
+      ],
+      "sources": [
+        {
+          "label": "CCNUCC — The Paris Agreement",
+          "url": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+          "consultedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "ignition-fusion",
+      "room": "energia",
+      "year": 2022,
+      "title": "L'ignition de la fusion",
+      "status": "historique",
+      "place": "Livermore, Californie",
+      "country": "États-Unis",
+      "continent": "Amériques",
+      "lat": 37.68,
+      "lon": -121.77,
+      "summary": "Le National Ignition Facility obtient pour la première fois plus d’énergie de fusion que d’énergie laser délivrée à la cible.",
+      "problem": "En laboratoire, la fusion par confinement inertiel n’avait jamais produit plus d’énergie que celle délivrée à la cible.",
+      "discovery": "Le 5 décembre 2022, 2,05 MJ d’énergie laser délivrés à la cible produisent 3,15 MJ d’énergie de fusion.",
+      "mechanism": [
+        "Jusqu’à 192 faisceaux laser sont tirés dans un petit cylindre creux d’environ un centimètre.",
+        "Les isotopes d’hydrogène de la capsule sont comprimés jusqu’à la fusion."
+      ],
+      "contributors": "Équipes du Lawrence Livermore National Laboratory.",
+      "impact": "Une preuve scientifique majeure, même si produire de l’électricité par fusion à l’échelle commerciale reste un défi considérable.",
+      "actions": [
+        "Suivre une conférence de vulgarisation scientifique."
+      ],
+      "related": [
+        "accord-de-paris",
+        "hydrogene-nouakchott"
+      ],
+      "sources": [
+        {
+          "label": "LLNL — Achieving fusion ignition",
+          "url": "https://lmf.llnl.gov/science/achieving-fusion-ignition",
+          "consultedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "hydrogene-nouakchott",
+      "room": "energia",
+      "year": 2039,
+      "title": "Le port d'hydrogène vert de Nouakchott",
+      "status": "fiction",
+      "place": "Nouakchott",
+      "country": "Mauritanie",
+      "continent": "Afrique",
+      "lat": 18.08,
+      "lon": -15.97,
+      "summary": "Scénario imaginé : le vent et le soleil mauritaniens alimentent un port d’hydrogène vert qui électrifie aussi les villages voisins.",
+      "problem": "Les grands projets énergétiques exportaient l’énergie sans toujours bénéficier aux populations locales.",
+      "discovery": "Un modèle « énergie d’abord locale » : 30 % de la production est réservée aux foyers, écoles et dispensaires.",
+      "mechanism": [
+        "Parcs éoliens et solaires hybrides sur la côte atlantique.",
+        "Électrolyse de l’eau de mer dessalée.",
+        "Coopératives énergétiques citoyennes."
+      ],
+      "contributors": "Ingénieurs mauritaniens, coopératives, universités du Maghreb et du Sahel (fictif).",
+      "impact": "Dans ce futur possible, 2 millions de personnes accèdent à une électricité fiable.",
+      "actions": [
+        "Découvrir les métiers des énergies renouvelables."
+      ],
+      "related": [
+        "accord-de-paris",
+        "ignition-fusion",
+        "oasis-atmospheriques"
+      ]
+    },
+    {
+      "id": "crispr",
+      "room": "vita",
+      "year": 2012,
+      "title": "Les ciseaux génétiques CRISPR-Cas9",
+      "status": "historique",
+      "place": "Berkeley & Umeå",
+      "country": "États-Unis / Suède",
+      "continent": "Monde",
+      "lat": 37.87,
+      "lon": -122.26,
+      "summary": "En 2012, Emmanuelle Charpentier et Jennifer Doudna montrent que le système bactérien CRISPR-Cas9 peut être programmé pour couper l’ADN à un endroit choisi.",
+      "problem": "Modifier un gène était long, difficile et peu précis.",
+      "discovery": "Un mécanisme de défense immunitaire des bactéries est reprogrammé pour couper l’ADN à un endroit choisi.",
+      "mechanism": [
+        "Un ARN guide repère la séquence cible.",
+        "La protéine Cas9 coupe l’ADN.",
+        "La cellule répare la coupure, permettant la modification."
+      ],
+      "contributors": "Emmanuelle Charpentier, Jennifer Doudna et leurs équipes. Prix Nobel de chimie 2020.",
+      "impact": "En décembre 2023, la FDA américaine approuve Casgevy, première thérapie fondée sur CRISPR/Cas9 autorisée aux États-Unis, pour certains patients atteints de drépanocytose.",
+      "actions": [
+        "S’informer sur la drépanocytose et le don de sang."
+      ],
+      "related": [
+        "vaccins-arnm",
+        "diagnostic-universel"
+      ],
+      "sources": [
+        {
+          "label": "Nobel Prize — Chemistry 2020 (communiqué)",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/"
+        },
+        {
+          "label": "FDA — Approbation de Casgevy (8 déc. 2023)",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+          "consultedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "vaccins-arnm",
+      "room": "vita",
+      "year": 2020,
+      "title": "Les vaccins à ARN messager",
+      "status": "historique",
+      "place": "Mondial",
+      "country": "Allemagne / États-Unis",
+      "continent": "Europe",
+      "lat": 49.99,
+      "lon": 8.27,
+      "summary": "En 2020, les premiers vaccins à ARNm contre la COVID-19 sont développés à une vitesse inédite, grâce à des travaux antérieurs sur les modifications des bases de l’ARN.",
+      "problem": "Une pandémie mondiale exigeait un vaccin en un temps record.",
+      "discovery": "Les travaux de Karikó et Weissman sur les modifications des bases nucléosidiques rendent l’ARNm utilisable comme vaccin.",
+      "mechanism": [
+        "L'ARNm transmet aux cellules les instructions pour fabriquer une protéine du virus.",
+        "Le système immunitaire apprend à la reconnaître.",
+        "L'ARNm se dégrade naturellement."
+      ],
+      "contributors": "Katalin Karikó et Drew Weissman (prix Nobel de physiologie ou médecine 2023), de nombreuses équipes de recherche et les volontaires des essais cliniques.",
+      "impact": "Une nouvelle plateforme vaccinale, étudiée pour d’autres maladies.",
+      "actions": [
+        "Mettre à jour vos vaccinations."
+      ],
+      "related": [
+        "crispr",
+        "vaccin-paludisme",
+        "diagnostic-universel"
+      ],
+      "sources": [
+        {
+          "label": "Nobel Prize — Medicine 2023 (communiqué)",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/press-release/"
+        }
+      ]
+    },
+    {
+      "id": "vaccin-paludisme",
+      "room": "vita",
+      "year": 2021,
+      "title": "Le premier vaccin contre le paludisme",
+      "status": "historique",
+      "place": "Ghana, Kenya, Malawi",
+      "country": "Kenya",
+      "continent": "Afrique",
+      "lat": -0.1,
+      "lon": 34.75,
+      "summary": "Le 6 octobre 2021, l'OMS recommande le vaccin RTS,S pour les enfants vivant dans les régions à transmission modérée à élevée.",
+      "problem": "Selon l’OMS, plus de 260 000 enfants africains de moins de cinq ans meurent chaque année du paludisme.",
+      "discovery": "Le programme pilote au Ghana, au Kenya et au Malawi montre une réduction significative (30 %) des cas graves et mortels.",
+      "mechanism": [
+        "Quatre doses administrées à partir de 5 mois.",
+        "À utiliser en complément des autres mesures de lutte contre le paludisme."
+      ],
+      "contributors": "Chercheurs, agents de santé communautaires et familles du Ghana, du Kenya et du Malawi.",
+      "impact": "Un nouvel outil de prévention du paludisme chez l’enfant en Afrique, dont l’OMS suit le déploiement.",
+      "actions": [
+        "Soutenir une ONG de santé communautaire."
+      ],
+      "related": [
+        "vaccins-arnm",
+        "diagnostic-universel"
+      ],
+      "sources": [
+        {
+          "label": "OMS — Recommandation RTS,S (2021)",
+          "url": "https://www.who.int/fr/news/item/06-10-2021-who-recommends-groundbreaking-malaria-vaccine-for-children-at-risk",
+          "consultedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "diagnostic-universel",
+      "room": "vita",
+      "year": 2044,
+      "title": "Le diagnostic universel de poche",
+      "status": "fiction",
+      "place": "Dakar & Lyon",
+      "country": "Sénégal",
+      "continent": "Afrique",
+      "lat": 14.7,
+      "lon": -17.45,
+      "summary": "Scénario imaginé : une puce en papier détecte 40 maladies à partir d’une goutte de sang, pour moins d’un euro.",
+      "problem": "Des millions de personnes vivent à des heures du laboratoire le plus proche.",
+      "discovery": "Un laboratoire miniaturisé sur papier, lisible avec la caméra de n’importe quel téléphone.",
+      "mechanism": [
+        "Microfluidique sur papier imprimé.",
+        "Lecture colorimétrique par téléphone.",
+        "Résultats partagés de façon chiffrée avec un soignant."
+      ],
+      "contributors": "Consortium d’universités africaines et européennes (scénario fictif).",
+      "impact": "Dans ce futur, le diagnostic devient un droit et non un privilège.",
+      "actions": [
+        "S’intéresser aux sciences du vivant et aux métiers du soin."
+      ],
+      "related": [
+        "crispr",
+        "vaccins-arnm",
+        "bouclier-citoyen"
+      ]
+    },
+    {
+      "id": "m-pesa",
+      "room": "nexus",
+      "year": 2007,
+      "title": "M-Pesa, l’argent dans le téléphone",
+      "status": "historique",
+      "place": "Nairobi",
+      "country": "Kenya",
+      "continent": "Afrique",
+      "lat": -1.29,
+      "lon": 36.82,
+      "summary": "En mars 2007, Safaricom lance au Kenya M-Pesa, un service qui permet de stocker et d’envoyer de l’argent depuis un téléphone mobile basique.",
+      "problem": "Envoyer de l’argent à des proches restait coûteux et lent pour de nombreux Kényans, loin des agences bancaires.",
+      "discovery": "Utiliser le téléphone mobile basique comme porte-monnaie sécurisé.",
+      "mechanism": [
+        "Dépôt d’espèces chez un agent local, converti en argent électronique.",
+        "Envoi à un autre numéro de téléphone.",
+        "Retrait d’espèces chez l’agent du destinataire."
+      ],
+      "contributors": "Safaricom, Vodafone et un réseau d’agents locaux.",
+      "impact": "Un modèle de paiement mobile devenu une référence pour l’inclusion financière dans d’autres pays.",
+      "actions": [
+        "Apprendre à protéger votre code PIN et vos données bancaires."
+      ],
+      "related": [
+        "rgpd",
+        "bouclier-citoyen"
+      ],
+      "sources": [
+        {
+          "label": "Vodafone — The story of M-Pesa",
+          "url": "https://www.vodafone.com/news/newsroom/digital-society/m-pesa-created",
+          "consultedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "rgpd",
+      "room": "nexus",
+      "year": 2016,
+      "title": "Le Règlement général sur la protection des données",
+      "status": "historique",
+      "place": "Bruxelles",
+      "country": "Union européenne",
+      "continent": "Europe",
+      "lat": 50.85,
+      "lon": 4.35,
+      "summary": "L'Union européenne adopte le RGPD (règlement du 27 avril 2016), applicable depuis le 25 mai 2018, qui renforce les droits des personnes sur leurs données.",
+      "problem": "Les règles de protection des données personnelles variaient d’un État à l’autre de l’Union européenne.",
+      "discovery": "Un cadre juridique qui place la personne au centre : consentement, droit à l’oubli, portabilité.",
+      "mechanism": [
+        "Consentement explicite.",
+        "Droit d’accès et d’effacement.",
+        "Amendes pouvant atteindre 20 millions d’euros ou 4 % du chiffre d’affaires annuel mondial pour les infractions les plus graves."
+      ],
+      "contributors": "Législateurs européens, autorités de protection, militants de la vie privée.",
+      "impact": "Un cadre européen de référence pour la protection des données personnelles.",
+      "actions": [
+        "Exercer votre droit d’accès auprès d’un service en ligne."
+      ],
+      "related": [
+        "m-pesa",
+        "cryptographie-post-quantique",
+        "bouclier-citoyen"
+      ],
+      "sources": [
+        {
+          "label": "CNIL — Le texte du RGPD",
+          "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "CNIL — Le RGPD : ce qui change pour les professionnels",
+          "url": "https://www.cnil.fr/fr/comprendre-le-rgpd/reglement-general-sur-la-protection-des-donnees-ce-qui-change-pour-les-professionnels"
+        }
+      ]
+    },
+    {
+      "id": "cryptographie-post-quantique",
+      "room": "nexus",
+      "year": 2024,
+      "title": "Les standards de cryptographie post-quantique",
+      "status": "historique",
+      "place": "Gaithersburg",
+      "country": "États-Unis",
+      "continent": "Amériques",
+      "lat": 39.14,
+      "lon": -77.2,
+      "summary": "Le 13 août 2024, le NIST publie ses trois premiers standards de chiffrement conçus pour résister aux futurs ordinateurs quantiques.",
+      "problem": "Un ordinateur quantique puissant pourrait casser une grande partie du chiffrement actuel.",
+      "discovery": "De nouveaux algorithmes fondés sur des problèmes mathématiques conçus pour résister aux ordinateurs quantiques.",
+      "mechanism": [
+        "FIPS 203 (ML-KEM) pour le chiffrement général et l’échange de clés.",
+        "FIPS 204 (ML-DSA) et 205 (SLH-DSA) pour les signatures numériques."
+      ],
+      "contributors": "Des experts en cryptographie de nombreux pays, au cours d’un processus du NIST de huit ans.",
+      "impact": "Le point de départ d’une migration des systèmes vers des algorithmes résistants aux ordinateurs quantiques.",
+      "actions": [
+        "Mettre à jour régulièrement vos appareils et logiciels."
+      ],
+      "related": [
+        "rgpd",
+        "bouclier-citoyen"
+      ],
+      "sources": [
+        {
+          "label": "NIST — Post-quantum cryptography standards",
+          "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+          "consultedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "bouclier-citoyen",
+      "room": "nexus",
+      "year": 2040,
+      "title": "Le Bouclier numérique citoyen",
+      "status": "fiction",
+      "place": "Réseau mondial",
+      "country": "Mondial",
+      "continent": "Monde",
+      "lat": 5,
+      "lon": 10,
+      "summary": "Scénario imaginé : chaque citoyen dispose d'une identité numérique souveraine qu'il contrôle entièrement.",
+      "problem": "Usurpations d’identité et fuites de données touchaient des milliards de personnes.",
+      "discovery": "Des identités décentralisées : vous ne partagez que la preuve nécessaire, jamais vos données brutes.",
+      "mechanism": [
+        "Preuves à divulgation nulle de connaissance.",
+        "Clés stockées sur l’appareil de l’utilisateur.",
+        "Audits publics et logiciels libres."
+      ],
+      "contributors": "Communautés open source, étudiants hackers éthiques, régulateurs (fictif).",
+      "impact": "Dans ce futur, prouver son âge ne révèle plus sa date de naissance.",
+      "actions": [
+        "Participer à un événement comme la Nuit de l’Info."
+      ],
+      "related": [
+        "rgpd",
+        "cryptographie-post-quantique",
+        "m-pesa"
+      ]
+    },
+    {
+      "id": "khan-academy",
+      "room": "humania",
+      "year": 2008,
+      "title": "L'école ouverte en ligne",
+      "status": "historique",
+      "place": "Mountain View",
+      "country": "États-Unis",
+      "continent": "Amériques",
+      "lat": 37.39,
+      "lon": -122.08,
+      "summary": "Salman Khan fonde la Khan Academy, organisation à but non lucratif qui propose des leçons gratuites en ligne.",
+      "problem": "Un enseignement de qualité restait inaccessible à des millions d’élèves.",
+      "discovery": "Des leçons gratuites, courtes et à son rythme, accessibles à tous.",
+      "mechanism": [
+        "Leçons vidéo courtes.",
+        "Exercices de pratique en ligne.",
+        "Accès gratuit."
+      ],
+      "contributors": "Salman Khan, enseignants et équipes de l’organisation.",
+      "impact": "Plus de 100 millions d’apprenants inscrits dans le monde, selon des chiffres publiés par des organismes tiers.",
+      "actions": [
+        "Créer ou traduire une ressource éducative libre."
+      ],
+      "related": [
+        "odd-2030",
+        "universite-sahel"
+      ],
+      "sources": [
+        {
+          "label": "Khan Academy — Une organisation à but non lucratif",
+          "url": "https://blog.khanacademy.org/did-you-know-khan-academy-is-a-nonprofit",
+          "consultedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "odd-2030",
+      "room": "humania",
+      "year": 2015,
+      "title": "Les 17 Objectifs de développement durable",
+      "status": "historique",
+      "place": "New York, siège de l’ONU",
+      "country": "États-Unis",
+      "continent": "Monde",
+      "lat": 40.75,
+      "lon": -73.97,
+      "summary": "Le 25 septembre 2015, l’Assemblée générale de l’ONU adopte, par la résolution 70/1, l’Agenda 2030 pour le développement durable : 17 objectifs et 169 cibles, acceptés par tous les pays et applicables à tous.",
+      "problem": "Concilier, dans un même cadre mondial, les dimensions économique, sociale et environnementale du développement, en prolongeant les Objectifs du Millénaire pour le développement et en visant ce qu’ils n’avaient pas atteint.",
+      "discovery": "Des objectifs et des cibles universels, que le texte décrit comme intégrés et indissociables.",
+      "mechanism": [
+        "17 objectifs et 169 cibles, en vigueur à partir du 1er janvier 2016.",
+        "Des cibles définies comme des ambitions mondiales : chaque gouvernement fixe ses propres cibles nationales, selon sa situation.",
+        "Un suivi et un examen volontaires, conduits par les pays, aux échelles nationale, régionale et mondiale."
+      ],
+      "contributors": "États membres de l’ONU, réunis à l’Assemblée générale, après plus de deux ans de consultations.",
+      "impact": "Un cadre commun mondial. Selon le rapport de l’ONU sur les ODD 2026 (publié le 7 juillet 2026), sur les 139 cibles disposant de données de tendance, 36 % sont en bonne voie ou progressent de façon modérée, 49 % avancent trop lentement et 15 % sont repassées sous leur niveau de 2015. L’ONU juge les progrès réels, mais inégaux et insuffisants.",
+      "actions": [
+        "Choisir un ODD et agir localement."
+      ],
+      "related": [
+        "accord-de-paris",
+        "khan-academy",
+        "droit-eau"
+      ],
+      "sources": [
+        {
+          "label": "ONU — A/RES/70/1, Transformer notre monde : l’Agenda 2030 (texte intégral, 25 septembre 2015)",
+          "url": "https://documents.un.org/doc/undoc/gen/n15/291/89/pdf/n1529189.pdf",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "ONU — Agenda 2030 (page de présentation)",
+          "url": "https://sdgs.un.org/2030agenda",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "ONU — Rapport sur les ODD 2026 (page de présentation, 7 juillet 2026)",
+          "url": "https://unstats.un.org/sdgs/report/2026/",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "ONU — Rapport sur les ODD 2026 : messages clés",
+          "url": "https://unstats.un.org/sdgs/files/report/2026/SDGs_Report_Key_Messages_2026.pdf",
+          "consultedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "universite-sahel",
+      "room": "humania",
+      "year": 2036,
+      "title": "L'Université ouverte du Sahel",
+      "status": "fiction",
+      "place": "Atar, Tombouctou, Agadez",
+      "country": "Mauritanie",
+      "continent": "Afrique",
+      "lat": 20.52,
+      "lon": -13.05,
+      "summary": "Scénario imaginé : une université nomade et numérique, héritière des grandes bibliothèques du désert.",
+      "problem": "Les jeunes ruraux devaient quitter leur région pour étudier.",
+      "discovery": "Des campus solaires mobiles reliés à des bibliothèques numérisées en arabe, pulaar, soninké, wolof et français.",
+      "mechanism": [
+        "Campus solaires itinérants.",
+        "Manuscrits anciens numérisés.",
+        "Mentorat entre générations."
+      ],
+      "contributors": "Enseignants, bibliothécaires de Chinguetti et Tombouctou, étudiants (fictif).",
+      "impact": "Dans ce futur, apprendre ne signifie plus partir.",
+      "actions": [
+        "Proposer une heure de mentorat à un élève plus jeune."
+      ],
+      "related": [
+        "khan-academy",
+        "canopee-sahelienne"
+      ]
+    },
+    {
+      "id": "droit-eau",
+      "room": "aqua",
+      "year": 2010,
+      "title": "L'eau, un droit humain",
+      "status": "historique",
+      "place": "New York, Assemblée générale",
+      "country": "Mondial",
+      "continent": "Monde",
+      "lat": 40.75,
+      "lon": -73.97,
+      "summary": "Le 28 juillet 2010, par la résolution 64/292 (122 voix pour, aucune contre, 41 abstentions), l'Assemblée générale de l'ONU reconnaît le droit à une eau potable salubre et propre et à l'assainissement comme un droit humain essentiel à la pleine jouissance de la vie et de tous les droits humains.",
+      "problem": "Selon le texte de la résolution, environ 884 millions de personnes n’avaient pas accès à une eau potable salubre et plus de 2,6 milliards n’avaient pas accès à un assainissement de base ; environ 1,5 million d’enfants de moins de cinq ans mouraient chaque année de maladies liées à l’eau et à l’assainissement.",
+      "discovery": "L'accès à l'eau potable et à l'assainissement est reconnu comme un droit humain.",
+      "mechanism": [
+        "La résolution 64/292 reconnaît ce droit comme essentiel à la pleine jouissance de la vie et de tous les droits humains.",
+        "Elle appelle les États et les organisations internationales à fournir des ressources financières, à renforcer les capacités et à transférer des technologies, par l’assistance et la coopération internationales, en particulier au profit des pays en développement.",
+        "Le 30 septembre 2010, le Conseil des droits de l’homme (résolution 15/9, adoptée sans vote) affirme que ce droit découle du droit à un niveau de vie suffisant et qu’il est lié au droit à la santé, au droit à la vie et à la dignité humaine. Dès 2002, le Comité des droits économiques, sociaux et culturels (observation générale n° 15) rattachait le droit à l’eau aux articles 11 et 12 du Pacte international relatif aux droits économiques, sociaux et culturels."
+      ],
+      "contributors": "Assemblée générale de l’ONU, Conseil des droits de l’homme, Comité des droits économiques, sociaux et culturels, experte indépendante de l’ONU chargée des obligations relatives à l’accès à l’eau potable et à l’assainissement.",
+      "impact": "Par elle-même, une résolution de l’Assemblée générale adresse des recommandations aux Membres (Charte de l’ONU, articles 10 et 14) ; le texte de la résolution 64/292 ne précise pas d’obligations juridiques pour les États. La résolution 15/9 du Conseil des droits de l’homme réaffirme que des traités existants, dont le Pacte relatif aux droits économiques, sociaux et culturels, entraînent des obligations pour les États parties en matière d’accès à l’eau potable et à l’assainissement. D’après UN News (1er octobre 2010), l’experte indépendante de l’ONU en a conclu que ce droit est juridiquement contraignant.",
+      "actions": [
+        "Réduire votre consommation d’eau quotidienne."
+      ],
+      "related": [
+        "day-zero",
+        "oasis-atmospheriques",
+        "odd-2030"
+      ],
+      "sources": [
+        {
+          "label": "ONU — A/RES/64/292, Le droit de l’homme à l’eau et à l’assainissement (texte intégral, 28 juillet 2010)",
+          "url": "https://digitallibrary.un.org/record/687002/files/A_RES_64_292-EN.pdf",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "UN News — L’Assemblée générale déclare l’accès à l’eau et à l’assainissement droit humain (28 juillet 2010, résultat du vote)",
+          "url": "https://news.un.org/en/story/2010/07/346122",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "ONU — A/HRC/RES/15/9, Conseil des droits de l’homme (30 septembre 2010)",
+          "url": "https://digitallibrary.un.org/record/691661/files/A_HRC_RES_15_9-EN.pdf",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "ONU — Comité DESC, observation générale n° 15 (2002), le droit à l’eau",
+          "url": "https://documents.un.org/doc/undoc/gen/g03/402/29/pdf/g0340229.pdf",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "UN News — Le droit à l’eau et à l’assainissement est juridiquement contraignant, affirme un organe clé de l’ONU (1er octobre 2010)",
+          "url": "https://news.un.org/en/story/2010/10/354542-right-water-and-sanitation-legally-binding-affirms-key-un-body",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "ONU — Charte des Nations Unies, chapitre IV (articles 10 et 14)",
+          "url": "https://www.un.org/en/node/125385",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "ONU — Charte, chapitre IV, article 10",
+          "url": "https://www.un.org/en/about-us/un-charter/chapter-4",
+          "consultedOn": "2026-12-02"
+        },
+        {
+          "label": "ONU — Statut juridique des résolutions de l’Assemblée générale",
+          "url": "https://ask.un.org/faq/14484",
+          "consultedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "day-zero",
+      "room": "aqua",
+      "year": 2018,
+      "title": "Le Cap évite le « Jour zéro »",
+      "status": "historique",
+      "place": "Le Cap",
+      "country": "Afrique du Sud",
+      "continent": "Afrique",
+      "lat": -33.92,
+      "lon": 18.42,
+      "summary": "Menacée de devoir couper l’eau courante, la ville du Cap réduit fortement sa consommation en 2018 ; le « Jour zéro » est repoussé, puis écarté après les pluies de l’hiver.",
+      "problem": "Trois années de sécheresse avaient presque vidé les réservoirs de la ville.",
+      "discovery": "La sobriété collective : limite de 50 litres par personne et par jour à partir de février 2018 (niveau de restriction 6B).",
+      "mechanism": [
+        "Restrictions par paliers jusqu’à 50 litres par personne et par jour.",
+        "Tarification progressive.",
+        "Réutilisation encouragée des eaux grises."
+      ],
+      "contributors": "Habitants, municipalité et agriculteurs de la région.",
+      "impact": "Une ville entière a pu réduire fortement sa consommation en quelques mois ; les fortes pluies de 2018 ont ensuite refait monter le niveau des barrages.",
+      "actions": [
+        "Mesurer votre consommation d’eau pendant une semaine."
+      ],
+      "related": [
+        "droit-eau",
+        "oasis-atmospheriques"
+      ],
+      "sources": [
+        {
+          "label": "SAnews — Cape residents limited to 50 litres of water (19 janv. 2018)",
+          "url": "https://sanews.gov.za/node/37579",
+          "consultedOn": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "oasis-atmospheriques",
+      "room": "aqua",
+      "year": 2043,
+      "title": "Les oasis atmosphériques",
+      "status": "fiction",
+      "place": "Adrar & Tagant",
+      "country": "Mauritanie",
+      "continent": "Afrique",
+      "lat": 20,
+      "lon": -11,
+      "summary": "Scénario imaginé : des tours solaires récoltent l'humidité de l'air pour irriguer des fermes du désert.",
+      "problem": "Les nappes phréatiques s'épuisaient et les oasis disparaissaient.",
+      "discovery": "Des matériaux poreux capturent la vapeur d’eau la nuit et la libèrent sous le soleil du jour.",
+      "mechanism": [
+        "Matériaux absorbants inspirés des MOF.",
+        "Goutte-à-goutte intelligent.",
+        "Gestion communautaire des quotas."
+      ],
+      "contributors": "Agriculteurs des oasis, chimistes, coopératives (fictif).",
+      "impact": "Dans ce futur, les palmeraies de l’Adrar reverdissent.",
+      "actions": [
+        "Découvrir les techniques traditionnelles de gestion de l’eau dans les oasis."
+      ],
+      "related": [
+        "droit-eau",
+        "day-zero",
+        "canopee-sahelienne",
+        "hydrogene-nouakchott"
+      ]
+    }
+  ],
+  "humanStories": [
+    {
+      "id": "mariem",
+      "name": "Mariem Ould",
+      "role": "Institutrice",
+      "place": "Atar, Mauritanie",
+      "year": "2026",
+      "status": "fiction",
+      "image": "/images/portrait-teacher.webp",
+      "imageAlt": "Illustration d’une institutrice souriante dans une salle de classe ouverte sur le désert, entourée d’élèves",
+      "imageKind": "generated",
+      "imageNote": "Illustration générée, personnage fictif",
+      "quote": "Quand un enfant apprend à lire, c'est tout un village qui gagne des yeux.",
+      "body": "Chaque matin, Mariem traverse quatre kilomètres de sable pour ouvrir l'école. Elle enseigne le français, l'arabe et les sciences à 46 élèves. Elle a installé un petit panneau solaire pour recharger une tablette partagée. Elle ne s'est jamais considérée comme une inventrice. Elle l'est pourtant."
+    },
+    {
+      "id": "kariko",
+      "name": "Katalin Karikó",
+      "role": "Biochimiste",
+      "place": "Hongrie → États-Unis",
+      "year": "2023",
+      "status": "historique",
+      "image": "/images/illustration-mrna.webp",
+      "imageAlt": "Illustration abstraite : un brin d’ARN messager lumineux, ponctué de perles colorées, au milieu de sphères translucides",
+      "imageKind": "illustration",
+      "imageNote": "Illustration abstraite dessinée en code ; ne représente pas Katalin Karikó",
+      "body": "D'après le comité Nobel, les travaux de Katalin Karikó et de Drew Weissman sur les modifications des bases nucléosidiques de l'ARN ont rendu possible la mise au point de vaccins à ARNm efficaces contre la COVID-19. Née en Hongrie, elle a mené une partie de sa carrière aux États-Unis. Ils ont reçu le prix Nobel de physiologie ou médecine 2023.",
+      "sources": [
+        {
+          "label": "Nobel Prize — Medicine 2023 (communiqué)",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/press-release/"
+        }
+      ]
+    },
+    {
+      "id": "kaedi",
+      "name": "Les élèves de Kaédi",
+      "role": "Club scientifique",
+      "place": "Kaédi, Mauritanie",
+      "year": "2031",
+      "status": "fiction",
+      "image": "/images/portrait-students.webp",
+      "imageAlt": "Illustration de trois jeunes élèves assemblant une pompe à eau solaire au crépuscule",
+      "imageKind": "generated",
+      "imageNote": "Illustration générée, personnages fictifs",
+      "quote": "On a construit la pompe avec des pièces de vélo. Elle arrose maintenant trois jardins.",
+      "body": "Dans ce récit imaginé, Fatimata, Oumar et Demba fabriquent une pompe solaire à partir de matériaux récupérés. Leur plan, partagé en ligne, sera reproduit dans 300 villages du fleuve Sénégal."
+    }
+  ],
+  "textStories": [
+    {
+      "name": "Wangari Maathai",
+      "role": "Fondatrice du Green Belt Movement · Prix Nobel de la paix 2004",
+      "status": "historique",
+      "text": "Elle fonde le Green Belt Movement en 1977 et mobilise des femmes kényanes pour planter des arbres. Le comité Nobel évoque 30 millions d'arbres plantés.",
+      "sources": [
+        {
+          "label": "Nobel Prize — Peace 2004 (communiqué)",
+          "url": "https://www.nobelprize.org/prizes/peace/2004/press-release/"
+        },
+        {
+          "label": "Nobel Prize — Wangari Maathai (faits)",
+          "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/facts/"
+        }
+      ]
+    },
+    {
+      "name": "William Kamkwamba",
+      "role": "Inventeur, Malawi",
+      "status": "historique",
+      "text": "Adolescent, il construit une éolienne avec des matériaux de récupération pour fournir de l'électricité à sa famille, à une période de famine au Malawi. Son récit, coécrit avec Bryan Mealer, est publié en 2009.",
+      "sources": [
+        {
+          "label": "Encyclopædia Britannica — William Kamkwamba",
+          "url": "https://www.britannica.com/biography/William-Kamkwamba"
+        }
+      ]
+    },
+    {
+      "name": "Vous",
+      "role": "Explorateur·rice temporel·le · 2026",
+      "status": "fiction",
+      "text": "La prochaine archive humaine n'est pas encore écrite. Elle commence par une action, même petite, que vous choisirez aujourd'hui."
+    }
+  ]
+}

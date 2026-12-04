@@ -1,0 +1,1826 @@
+{
+  "date": "2026-12-04T03:01:36.156Z",
+  "checks": [
+    {
+      "ok": true,
+      "label": "HTTP /",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /musee",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /musee",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /musee",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /musee",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /musee",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /flux",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /flux",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /flux",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /flux",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /flux",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /labo",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /labo",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /labo",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /labo",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /labo",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /terre",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /terre",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /terre",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /terre",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /terre",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /archives-humaines",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /archives-humaines",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /archives-humaines",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /archives-humaines",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /archives-humaines",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /capsule",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /capsule",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /capsule",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /capsule",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /capsule",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /passeport",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /passeport",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /passeport",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /passeport",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /passeport",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /final",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /final",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /final",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /final",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /final",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /catalogue",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /catalogue",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /catalogue",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /catalogue",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /catalogue",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /batisseurs",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /batisseurs",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /batisseurs",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /batisseurs",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /batisseurs",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /nouakchott-2046",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /nouakchott-2046",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /nouakchott-2046",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /nouakchott-2046",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /nouakchott-2046",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /inexistante",
+      "details": "404"
+    },
+    {
+      "ok": true,
+      "label": "Console /inexistante",
+      "details": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "ok": true,
+      "label": "Sans script /inexistante",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /inexistante",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /inexistante",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /salles/gaia",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /salles/gaia",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /salles/gaia",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /salles/gaia",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /salles/gaia",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /salles/energia",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /salles/energia",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /salles/energia",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /salles/energia",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /salles/energia",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /salles/vita",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /salles/vita",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /salles/vita",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /salles/vita",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /salles/vita",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /salles/nexus",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /salles/nexus",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /salles/nexus",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /salles/nexus",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /salles/nexus",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /salles/humania",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /salles/humania",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /salles/humania",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /salles/humania",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /salles/humania",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /salles/aqua",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /salles/aqua",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /salles/aqua",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /salles/aqua",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /salles/aqua",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/grande-muraille-verte",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/grande-muraille-verte",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/grande-muraille-verte",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/grande-muraille-verte",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/grande-muraille-verte",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/cadre-kunming-montreal",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/cadre-kunming-montreal",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/cadre-kunming-montreal",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/cadre-kunming-montreal",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/cadre-kunming-montreal",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/canopee-sahelienne",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/canopee-sahelienne",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/canopee-sahelienne",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/canopee-sahelienne",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/canopee-sahelienne",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/accord-de-paris",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/accord-de-paris",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/accord-de-paris",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/accord-de-paris",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/accord-de-paris",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/ignition-fusion",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/ignition-fusion",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/ignition-fusion",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/ignition-fusion",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/ignition-fusion",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/hydrogene-nouakchott",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/hydrogene-nouakchott",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/hydrogene-nouakchott",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/hydrogene-nouakchott",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/hydrogene-nouakchott",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/crispr",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/crispr",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/crispr",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/crispr",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/crispr",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/vaccins-arnm",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/vaccins-arnm",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/vaccins-arnm",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/vaccins-arnm",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/vaccins-arnm",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/vaccin-paludisme",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/vaccin-paludisme",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/vaccin-paludisme",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/vaccin-paludisme",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/vaccin-paludisme",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/diagnostic-universel",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/diagnostic-universel",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/diagnostic-universel",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/diagnostic-universel",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/diagnostic-universel",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/m-pesa",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/m-pesa",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/m-pesa",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/m-pesa",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/m-pesa",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/rgpd",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/rgpd",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/rgpd",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/rgpd",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/rgpd",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/cryptographie-post-quantique",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/cryptographie-post-quantique",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/cryptographie-post-quantique",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/cryptographie-post-quantique",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/cryptographie-post-quantique",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/bouclier-citoyen",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/bouclier-citoyen",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/bouclier-citoyen",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/bouclier-citoyen",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/bouclier-citoyen",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/khan-academy",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/khan-academy",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/khan-academy",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/khan-academy",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/khan-academy",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/odd-2030",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/odd-2030",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/odd-2030",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/odd-2030",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/odd-2030",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/universite-sahel",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/universite-sahel",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/universite-sahel",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/universite-sahel",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/universite-sahel",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/droit-eau",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/droit-eau",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/droit-eau",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/droit-eau",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/droit-eau",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/day-zero",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/day-zero",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/day-zero",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/day-zero",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/day-zero",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "HTTP /exposition/oasis-atmospheriques",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Console /exposition/oasis-atmospheriques",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Sans script /exposition/oasis-atmospheriques",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Aucun bouton inerte /exposition/oasis-atmospheriques",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/oasis-atmospheriques",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /musee",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /flux",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /labo",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /nouakchott-2046",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /terre",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /passeport",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /salles/gaia",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/grande-muraille-verte",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /archives-humaines",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /capsule",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /final",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /catalogue",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /batisseurs",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /salles/energia",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /salles/vita",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /salles/nexus",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /salles/humania",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /salles/aqua",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/m-pesa",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/khan-academy",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/droit-eau",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/crispr",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/accord-de-paris",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/odd-2030",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/rgpd",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/day-zero",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/vaccins-arnm",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/vaccin-paludisme",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/cadre-kunming-montreal",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/ignition-fusion",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/cryptographie-post-quantique",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/universite-sahel",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/hydrogene-nouakchott",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/bouclier-citoyen",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/canopee-sahelienne",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/oasis-atmospheriques",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /exposition/diagnostic-universel",
+      "details": "200"
+    },
+    {
+      "ok": true,
+      "label": "Lien interne /inexistante",
+      "details": "404"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /musee",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /flux",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /labo",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /terre",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /archives-humaines",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /capsule",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /passeport",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /final",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /catalogue",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /batisseurs",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /nouakchott-2046",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /inexistante",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /salles/gaia",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /salles/energia",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /salles/vita",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /salles/nexus",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /salles/humania",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /salles/aqua",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/grande-muraille-verte",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/cadre-kunming-montreal",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/canopee-sahelienne",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/accord-de-paris",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/ignition-fusion",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/hydrogene-nouakchott",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/crispr",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/vaccins-arnm",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/vaccin-paludisme",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/diagnostic-universel",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/m-pesa",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/rgpd",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/cryptographie-post-quantique",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/bouclier-citoyen",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/khan-academy",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/odd-2030",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/universite-sahel",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/droit-eau",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/day-zero",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement desktop /exposition/oasis-atmospheriques",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement tablet /",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement tablet /musee",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement tablet /salles/gaia",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement tablet /exposition/grande-muraille-verte",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement tablet /flux",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement tablet /labo",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement tablet /terre",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement tablet /capsule",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement tablet /passeport",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement tablet /catalogue",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement tablet /final",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /musee",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /flux",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /labo",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /terre",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /archives-humaines",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /capsule",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /passeport",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /final",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /catalogue",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /batisseurs",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /nouakchott-2046",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /inexistante",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /salles/gaia",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /salles/energia",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /salles/vita",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /salles/nexus",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /salles/humania",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /salles/aqua",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/grande-muraille-verte",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/cadre-kunming-montreal",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/canopee-sahelienne",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/accord-de-paris",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/ignition-fusion",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/hydrogene-nouakchott",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/crispr",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/vaccins-arnm",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/vaccin-paludisme",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/diagnostic-universel",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/m-pesa",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/rgpd",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/cryptographie-post-quantique",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/bouclier-citoyen",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/khan-academy",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/odd-2030",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/universite-sahel",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/droit-eau",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/day-zero",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement mobile /exposition/oasis-atmospheriques",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement narrow /",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement narrow /musee",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement narrow /salles/gaia",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement narrow /exposition/grande-muraille-verte",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement narrow /flux",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement narrow /labo",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement narrow /terre",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement narrow /capsule",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement narrow /passeport",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement narrow /catalogue",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Pas de débordement narrow /final",
+      "details": "0"
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré grande-muraille-verte",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré cadre-kunming-montreal",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré canopee-sahelienne",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré accord-de-paris",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré ignition-fusion",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré hydrogene-nouakchott",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré crispr",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré vaccins-arnm",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré vaccin-paludisme",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré diagnostic-universel",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré m-pesa",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré rgpd",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré cryptographie-post-quantique",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré bouclier-citoyen",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré khan-academy",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré odd-2030",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré universite-sahel",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré droit-eau",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré day-zero",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi restauré oasis-atmospheriques",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Passeport à 20/20",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Six salles suivies",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Épilogue complet débloqué",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Preset Future Lab totalise 100",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Future Lab enregistré",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Défi Future Lab évalué",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Preset Nouakchott totalise 100",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Mission Nouakchott enregistrée",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Capsule scellée",
+      "details": ""
+    },
+    {
+      "ok": true,
+      "label": "Catalogue recherche et filtres",
+      "details": ""
+    }
+  ],
+  "failures": []
+}

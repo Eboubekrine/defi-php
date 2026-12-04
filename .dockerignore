@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+!.env.example
+.tmp-reference
+artifacts
+tools
+docs
+storage/*
+!storage/.htaccess
+node_modules
+*.tar.gz

@@ -1,0 +1,366 @@
+/* ==========================================================================
+   CHRONOS 2046 — PHP Edition : composants serveur et animations CSS natives.
+   Complète style.css (identité visuelle d'origine) sans la modifier.
+   Aucune interaction ne dépend de JavaScript ; toutes les animations
+   s'arrêtent avec prefers-reduced-motion.
+   ========================================================================== */
+
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.small{font-size:.85rem}
+main:focus{outline:none}
+code{font-family:'IBM Plex Mono',monospace;font-size:.9em;color:var(--cyan)}
+
+/* ---------- Pied de page, notifications, bandeau hors ligne ---------- */
+.site-footer{display:grid;gap:.4rem;margin-top:4rem;padding:2.5rem 0 3rem;border-top:1px solid var(--line);font-size:.85rem}
+.site-footer p{display:flex;align-items:center;gap:.6rem;margin:0}
+.site-footer .mark{width:22px;height:22px}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:.5rem}
+.site-footer nav a{color:var(--mist);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(148,163,184,.35)}
+.site-footer nav a:hover{color:var(--ink)}
+.notice{animation:notice-in .5s cubic-bezier(.2,.9,.3,1.2) both, notice-out .6s ease 6s forwards}
+.notice-warning{border-color:var(--gold);color:var(--gold)}
+.offline-banner{margin:0;padding:.7rem max(32px,calc((100vw - 1376px)/2));border-bottom:1px dashed rgba(233,199,123,.5);background:rgba(233,199,123,.07);color:var(--gold);font-size:.85rem}
+.notice-inline{border-left:3px solid var(--gold);padding:.5rem .9rem;color:var(--gold)}
+@keyframes notice-in{from{opacity:0;transform:translate(-50%,-16px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes notice-out{to{opacity:0;visibility:hidden;transform:translate(-50%,-10px)}}
+
+/* ---------- Lumière du musée : l'ambiance s'éclaire avec la restauration ---------- */
+.lumen-1 .ambient{opacity:.6}
+.lumen-3 .ambient,.lumen-4 .ambient{background-color:rgba(84,230,231,.015)}
+.lumen-5 .ambient{background-image:radial-gradient(ellipse 80% 60% at 50% 0,rgba(233,199,123,.08),transparent 60%),linear-gradient(rgba(148,163,184,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.018) 1px,transparent 1px)}
+
+/* ---------- Portail : arc de progression et paliers ---------- */
+.portal-arc{position:absolute;inset:8%;border-radius:50%;background:conic-gradient(var(--gold) calc(var(--p,0) * 1%),transparent 0);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));filter:drop-shadow(0 0 6px rgba(233,199,123,.6));animation:arc-in 1.6s cubic-bezier(.2,.8,.2,1) both}
+.portal.tier-1 .portal-ring{opacity:.45}
+.portal.tier-3 .portal-core,.portal.tier-4 .portal-core{box-shadow:0 0 40px rgba(84,230,231,.25)}
+.portal.tier-5 .portal-core{box-shadow:0 0 70px rgba(233,199,123,.45);animation:breathe 4s ease-in-out infinite}
+.broken-portal .portal-ring{border-color:rgba(248,113,113,.5)}
+.broken-portal .portal-core strong{color:var(--anomaly);animation:flicker 3s steps(1) infinite}
+.waking-portal .portal-core strong{color:var(--gold);animation:breathe 2s ease-in-out infinite}
+.sealed-portal .portal-core{box-shadow:0 0 60px rgba(80,201,154,.4)}
+@keyframes arc-in{from{clip-path:circle(0)}to{clip-path:circle(75%)}}
+@keyframes breathe{50%{transform:scale(1.04);filter:brightness(1.2)}}
+@keyframes flicker{0%,100%{opacity:1}42%{opacity:.2}44%{opacity:1}70%{opacity:.5}72%{opacity:1}}
+
+/* ---------- Introduction : tunnel temporel et glitch ---------- */
+.warp{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.warp i{position:absolute;width:20vmin;aspect-ratio:1;border:1px solid rgba(84,230,231,.35);border-radius:50%;animation:warp 6s linear infinite;opacity:0}
+.warp i:nth-child(2){animation-delay:1s}.warp i:nth-child(3){animation-delay:2s}.warp i:nth-child(4){animation-delay:3s;border-color:rgba(233,199,123,.35)}.warp i:nth-child(5){animation-delay:4s}.warp i:nth-child(6){animation-delay:5s}
+.intro:has(.intro-pause input:checked) .warp i,.intro:has(.intro-pause input:checked) .glitch:before,.intro:has(.intro-pause input:checked) .glitch:after{animation-play-state:paused}
+@keyframes warp{0%{transform:scale(.2);opacity:0}15%{opacity:1}100%{transform:scale(6);opacity:0}}
+.glitch{position:relative}
+.glitch:before,.glitch:after{content:attr(data-text);position:absolute;inset:0;pointer-events:none}
+.glitch:before{color:var(--cyan);clip-path:inset(0 0 60% 0);transform:translate(-3px);animation:glitch 2.8s steps(2) infinite;opacity:.7}
+.glitch:after{color:var(--anomaly);clip-path:inset(55% 0 0 0);transform:translate(3px);animation:glitch 3.4s steps(2) infinite reverse;opacity:.6}
+@keyframes glitch{0%,86%{transform:translate(0);clip-path:inset(0 0 100% 0)}88%{transform:translate(-4px,1px);clip-path:inset(10% 0 55% 0)}92%{transform:translate(4px,-1px);clip-path:inset(60% 0 8% 0)}96%{transform:translate(-2px);clip-path:inset(35% 0 40% 0)}100%{transform:translate(0);clip-path:inset(0 0 100% 0)}}
+
+/* ---------- Hall : portes ---------- */
+.door{transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s}
+.door:hover,.door:focus-visible{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 18px 40px -20px var(--accent)}
+.door-complete{box-shadow:inset 0 -3px 0 var(--accent)}
+.door-complete strong:after{content:" ✓";color:var(--accent)}
+@media (prefers-reduced-motion:no-preference){
+  .doors .door{animation:rise .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0) * 90ms + .2s)}
+  .reveal-title{animation:title-in 1.1s cubic-bezier(.2,.8,.2,1) both}
+}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes title-in{from{opacity:0;letter-spacing:.1em;filter:blur(8px)}to{opacity:1;filter:none}}
+
+/* ---------- Révélation au défilement (CSS scroll-driven, amélioration progressive) ---------- */
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .scroll-reveal{animation:reveal linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+  }
+}
+@keyframes reveal{from{opacity:0;transform:translateY(40px) scale(.98)}to{opacity:1;transform:none}}
+
+/* ---------- Fiche d'exposition ---------- */
+.exhibit-year.damaged{position:relative;opacity:.55;filter:blur(.4px)}
+.exhibit-year.damaged:after{content:attr(data-text);position:absolute;left:0;top:0;color:var(--anomaly);opacity:.35;clip-path:inset(40% 0 35% 0);transform:translateX(6px);animation:glitch 4s steps(2) infinite}
+.just-restored .exhibit-year{animation:reconnect 1.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes reconnect{0%{opacity:.3;filter:blur(6px) hue-rotate(90deg);letter-spacing:.05em}60%{filter:blur(0) brightness(1.6)}100%{opacity:1;filter:none}}
+.restore{position:relative;overflow:hidden}
+.restore.is-restored{border-color:color-mix(in srgb,var(--tone) 55%,transparent)}
+.restore-burst{position:absolute;left:50%;top:5rem;width:0;height:0;pointer-events:none}
+.restore-burst i{position:absolute;width:3px;height:70px;left:-1px;top:-35px;background:linear-gradient(var(--tone),transparent);transform-origin:50% 0;opacity:0;animation:burst 1.3s cubic-bezier(.2,.8,.2,1) .15s both}
+.restore-burst i:nth-child(1){--r:0deg}.restore-burst i:nth-child(2){--r:45deg}.restore-burst i:nth-child(3){--r:90deg}.restore-burst i:nth-child(4){--r:135deg}.restore-burst i:nth-child(5){--r:180deg}.restore-burst i:nth-child(6){--r:225deg}.restore-burst i:nth-child(7){--r:270deg}.restore-burst i:nth-child(8){--r:315deg}
+@keyframes burst{0%{opacity:0;transform:rotate(var(--r)) translateY(0) scaleY(.2)}30%{opacity:1}100%{opacity:0;transform:rotate(var(--r)) translateY(140px) scaleY(1)}}
+
+/* ---------- Défis ---------- */
+.challenge .instruction{color:var(--cyan);font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}
+.challenge h3 .solved-tag{font:600 .8rem Inter;color:var(--hope);border:1px solid var(--hope);padding:.15rem .5rem;vertical-align:middle}
+.challenge-form{display:grid;gap:1.25rem;margin-top:1.5rem}
+.challenge-form .button{justify-self:start}
+.challenge select,.challenge-form select{max-width:100%;min-height:44px;border:1px solid rgba(148,163,184,.45);background:var(--void);color:var(--ink);padding:.5rem .7rem;font:inherit}
+.challenge select:focus-visible{border-color:var(--cyan)}
+.statements{display:grid;gap:1rem;margin:0;padding:0;list-style:none}
+.statements fieldset{margin:0;border:1px dashed rgba(148,163,184,.35);padding:1rem;background:var(--void)}
+.statements legend{float:left;width:100%;margin-bottom:.8rem;color:var(--ink);font-size:1rem;text-transform:none;letter-spacing:0}
+.statements .n{font:600 .75rem 'IBM Plex Mono';color:var(--room)}
+.toggle-pair{clear:both;display:flex;flex-wrap:wrap;gap:.5rem}
+.toggle-pair label,.decision-options label,.decision-criteria label{display:flex;align-items:center;gap:.6rem;min-height:44px;padding:.6rem .9rem;border:1px solid rgba(148,163,184,.35);background:var(--deep);cursor:pointer;transition:border-color .2s,background .2s}
+.toggle-pair label:has(input:checked),.decision-options label:has(input:checked),.decision-criteria label:has(input:checked){border-color:var(--room);background:color-mix(in srgb,var(--room) 14%,var(--deep))}
+.challenge input[type=radio]{accent-color:var(--room);width:18px;height:18px}
+.challenge label{padding:0;border:0;background:none}
+.challenge .toggle-pair label,.challenge .decision-options label,.challenge .decision-criteria label{padding:.6rem .9rem;border:1px solid rgba(148,163,184,.35)}
+.item-note{margin:.6rem 0 0;color:var(--gold);font-size:.88rem}
+.item-mark{margin-left:.5rem;font-weight:700}
+.item-mark.ok{color:var(--hope)}.item-mark.ko{color:var(--anomaly)}
+.fragment-text{font-size:1.1rem;line-height:2.3}
+.fragment-text .blank{display:inline-flex;align-items:center;gap:.25rem;vertical-align:middle}
+.fragment-text select{border-style:dashed;border-color:var(--room);max-width:min(100%,28rem)}
+.timeline-order,.match-list{display:grid;gap:.6rem;margin:0;padding:0;list-style:none}
+.timeline-order label,.match-list label{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;padding:.75rem;border:1px solid rgba(148,163,184,.3)!important;background:var(--void)!important}
+.match-list label b{flex:1 1 14rem}
+.decision-options,.decision-criteria{display:grid;gap:.5rem;margin:0;border:0;padding:0}
+.decision-options legend,.decision-criteria legend{margin-bottom:.6rem;color:var(--mist);font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}
+.challenge-feedback{margin:1.5rem 0;padding:1rem 1.2rem;border-left:4px solid var(--mist);background:rgba(148,163,184,.07);animation:feedback .5s cubic-bezier(.2,.8,.2,1) both}
+.challenge-feedback.success{border-color:var(--hope);background:rgba(80,201,154,.08)}
+.challenge-feedback.failure{border-color:var(--gold)}
+.challenge-feedback.incomplete{border-color:var(--cyan)}
+.challenge-feedback .score{margin:0 0 .3rem;font:700 1.6rem 'Space Grotesk';color:var(--gold)}
+.challenge-feedback .hint{color:var(--mist)}
+.is-wrong{animation:shake .45s cubic-bezier(.36,.07,.19,.97) both}
+.tradeoffs{display:grid;gap:.5rem;margin:1rem 0 0;padding:0;list-style:none}
+.tradeoffs li{padding:.6rem .8rem;border:1px solid var(--line)}
+.tradeoffs li.ok b{color:var(--hope)}.tradeoffs li.ko b{color:var(--anomaly)}
+.hint-box summary{cursor:pointer;color:var(--mist);text-decoration:underline;text-underline-offset:4px}
+.hint-box p{color:var(--gold)}
+.bonus-challenges{margin:4rem 0;padding-top:3rem;border-top:1px solid var(--line)}
+.bonus-challenges h2{font:700 2.3rem 'Space Grotesk'}
+.bonus-challenges .challenge{margin-left:0}
+@keyframes feedback{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@keyframes shake{10%,90%{transform:translateX(-1px)}20%,80%{transform:translateX(2px)}30%,50%,70%{transform:translateX(-4px)}40%,60%{transform:translateX(4px)}}
+
+/* ---------- Flux temporel : filtres actifs ---------- */
+.filter-bar a[aria-current]{border-color:var(--cyan);background:rgba(84,230,231,.1);color:var(--cyan)}
+.filter-bar a{color:var(--ink)}
+.empty-state{padding:3rem 0;text-align:center;color:var(--mist)}
+.empty-state a{color:var(--cyan);text-decoration:underline}
+
+/* ---------- Future Lab ---------- */
+.lever{margin:1.1rem 0}
+.lever>label{display:flex;justify-content:space-between;gap:1rem;margin-bottom:.4rem}
+.lever>label span{display:grid}
+.lever>label small{color:var(--mist);font-size:.78rem}
+.lever output{font:700 1rem 'IBM Plex Mono';color:var(--gold);white-space:nowrap}
+.lever-row{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;gap:.5rem}
+.step{min-height:44px;border:1px solid rgba(148,163,184,.45);background:transparent;font:600 .85rem 'IBM Plex Mono';cursor:pointer;transition:background .2s,border-color .2s}
+.step:hover:not(:disabled){border-color:var(--gold);background:rgba(233,199,123,.1)}
+.step:disabled{opacity:.35;cursor:not-allowed}
+.lever input[type=range]{width:100%;height:28px;margin:0;background:transparent;accent-color:var(--gold);cursor:pointer}
+.allocation h2 strong.balanced{color:var(--hope)}
+.allocation .preset-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
+.allocation .preset-row .button{width:auto;flex:1 1 auto;margin-top:0;font-size:.85rem}
+.form-errors{margin:.8rem 0;padding:.7rem 1rem .7rem 1.8rem;border-left:3px solid var(--anomaly);color:#fca5a5;font-size:.9rem}
+.world{min-height:0;background:var(--deep);padding:0;display:flex;flex-direction:column}
+.world .world-badge{position:absolute;top:.75rem;left:.75rem;z-index:2;border:1px solid var(--gold);background:var(--void);padding:.3rem .5rem;color:var(--gold);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em}
+.world footer{position:static}
+.world-svg{display:block;width:100%;height:auto;flex:1}
+.w-sun{animation:sun 9s ease-in-out infinite alternate}
+.w-haze{animation:haze 7s ease-in-out infinite alternate}
+.w-river{animation:river 5s ease-in-out infinite alternate}
+.w-tree{transform-box:fill-box;transform-origin:50% 100%;animation:sway 4s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -.6s)}
+.w-panel rect{animation:glint 6s ease-in-out infinite;animation-delay:calc(var(--i) * .3s)}
+.w-lamp.on circle{filter:drop-shadow(0 0 4px #f3d27a);animation:breathe 3s ease-in-out infinite}
+.w-school rect.lit{animation:glint 5s ease-in-out infinite}
+.w-tap .drop{animation:drop 1.6s ease-in infinite;animation-delay:calc(var(--i) * .3s)}
+.w-antenna .blink{animation:flicker 2s steps(1) infinite;animation-delay:calc(var(--i) * .4s)}
+.w-drone{animation:hover 3.2s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -.8s)}
+.w-sensor{animation:breathe 2.4s ease-in-out infinite;animation-delay:calc(var(--i) * .25s)}
+.w-person{animation:walk 6s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -.7s)}
+@keyframes sun{to{transform:translateY(-8px)}}
+@keyframes haze{to{opacity:.25}}
+@keyframes river{to{opacity:.8}}
+@keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+@keyframes glint{50%{filter:brightness(1.6)}}
+@keyframes drop{0%{transform:translateY(-4px);opacity:0}30%{opacity:1}100%{transform:translateY(10px);opacity:0}}
+@keyframes hover{to{transform:translate(18px,-8px)}}
+@keyframes walk{to{transform:translateX(14px)}}
+.lab-reading{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;margin-top:2rem}
+.lab-summary{border:1px solid var(--line);border-left:3px solid var(--cyan);padding:1.25rem}
+.lab-summary p:last-child{margin-bottom:0}
+.world-text summary,.indicator details summary,.nk-dim summary,.missions details summary,.assumptions summary{cursor:pointer;color:var(--cyan);font-size:.85rem}
+.world-text dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1rem}
+.world-text dt{color:var(--mist)}
+.world-text dd{margin:0}
+.gauge{position:relative;height:8px;margin:.6rem 0 1rem;background:repeating-linear-gradient(90deg,rgba(255,255,255,.1) 0 6px,transparent 6px 8px)}
+.gauge i{position:absolute;inset:0 auto 0 0;width:calc(var(--v) * 1%);background:repeating-linear-gradient(90deg,var(--lv,var(--cyan)) 0 6px,transparent 6px 8px);animation:fill 1.2s cubic-bezier(.2,.8,.2,1) both}
+.level-solide{--lv:var(--hope)}.level-moyen,.level-correct{--lv:var(--cyan)}.level-fragile{--lv:var(--gold)}.level-critique{--lv:var(--anomaly)}
+.indicator h3 span,.nk-dim h4 span{color:var(--lv)}
+@keyframes fill{from{width:0}}
+.lab-notes{margin:2rem 0 0;padding:0;list-style:none;display:grid;gap:.6rem}
+.lab-notes li{padding:.8rem 1rem;border-left:3px solid var(--gold);background:rgba(233,199,123,.05)}
+.missions article.done{border-color:var(--hope)}
+.missions article.done h3{color:var(--hope)}
+.criteria{margin:.5rem 0 1rem;padding:0;list-style:none;font-size:.9rem}
+.criteria li{color:var(--mist)}.criteria li.met{color:var(--hope)}
+.criteria span{font:.8rem 'IBM Plex Mono'}
+.mission-result{padding:.7rem .9rem;border-left:3px solid var(--gold)}
+.mission-result.success{border-color:var(--hope);color:var(--hope)}
+.assumptions{margin-top:2rem;color:var(--mist);font-size:.9rem}
+
+/* ---------- Nouakchott : mission ---------- */
+.nouakchott-mission form{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;margin-top:2rem}
+.nk-budget{align-self:start;position:sticky;top:84px;display:grid;gap:.6rem;border:1px solid var(--line);padding:1.25rem}
+.nk-budget strong{font:700 2.4rem 'Space Grotesk'}
+.nk-budget small{color:var(--mist);font-size:.9rem}
+.nk-budget progress{width:100%}
+.coast-sim{position:relative;height:110px;margin:2rem 0;overflow:hidden;border:1px solid var(--line);background:linear-gradient(#0d1a2b,#101b2b)}
+.coast-sim span{position:absolute;bottom:0}
+.coast-sim .sea{left:0;width:42%;height:60%;background:linear-gradient(90deg,#1f7fa8,#54e6e7);animation:tide 4s ease-in-out infinite alternate}
+.coast-sim .dune{left:38%;width:14%;height:42%;border-radius:60% 60% 0 0;background:#c9a96e}
+.coast-sim .city-line{left:52%;right:0;height:30%;background:repeating-linear-gradient(90deg,#3a4c66 0 18px,#24334a 18px 26px);clip-path:polygon(0 40%,8% 40%,8% 0,14% 0,14% 50%,30% 50%,30% 10%,36% 10%,36% 60%,60% 60%,60% 20%,66% 20%,66% 45%,100% 45%,100% 100%,0 100%)}
+.sea-flood .sea{width:68%;animation:flood 3s ease-in-out infinite alternate}
+.sea-flood .dune{height:20%}
+.sea-partial .dune{height:32%}
+.sea-safe .dune{height:58%;background:#d8b878;box-shadow:0 0 18px rgba(80,201,154,.4)}
+@keyframes tide{to{transform:translateX(-12px)}}
+@keyframes flood{to{width:78%}}
+.flood-alert{padding:.7rem 1rem;border:1px solid var(--anomaly);color:#fca5a5;animation:flicker 4s steps(1) infinite}
+.nk-dimensions{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin-top:1.5rem}
+.nk-dim{border-top:1px solid var(--line);padding-top:1rem}
+.nk-dim h4{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem;margin:0;font:700 1.1rem 'Space Grotesk'}
+.nk-dim h4 span{font:400 .8rem 'IBM Plex Mono'}
+.nk-results h3 small{color:var(--mist);font:400 .9rem Inter}
+
+/* ---------- Nouakchott : exposition ---------- */
+.coast-line{position:relative;overflow:hidden}
+.coast-line .wave{position:absolute;left:-10%;right:-10%;height:40%;border-top:2px solid rgba(84,230,231,.5);border-radius:50%;animation:wave 6s ease-in-out infinite}
+.coast-line .wave:nth-child(1){top:30%}.coast-line .wave:nth-child(2){top:45%;animation-delay:-2s;border-color:rgba(84,230,231,.3)}.coast-line .wave:nth-child(3){top:60%;animation-delay:-4s;border-color:rgba(233,199,123,.3)}
+@keyframes wave{50%{transform:translateX(5%) scaleY(1.2)}}
+.nk-index{display:flex;flex-wrap:wrap;gap:.5rem;margin:3rem 0}
+.nk-index a{display:flex;gap:.5rem;padding:.6rem .8rem;border:1px solid var(--line);font-size:.85rem;transition:border-color .2s}
+.nk-index a span{color:var(--gold);font-family:'IBM Plex Mono'}
+.nk-index a:hover{border-color:var(--gold)}
+.nk-theme{margin:4rem 0;padding-top:3rem;border-top:1px solid var(--line);scroll-margin-top:80px}
+.nk-theme>header{display:flex;gap:1.5rem;align-items:flex-start}
+.nk-num{font:700 4rem/1 'Space Grotesk';color:var(--gold);opacity:.7}
+.nk-theme h2{margin:0;font:700 clamp(1.8rem,3vw,2.6rem) 'Space Grotesk'}
+.nk-question{color:var(--mist);font-size:1.1rem}
+.nk-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:2rem 0}
+.nk-facts article{border:1px solid rgba(233,199,123,.3);padding:1.2rem}
+.sources{margin:.6rem 0 0;padding:0;list-style:none;font-size:.82rem}
+.sources a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+.sources small{color:var(--mist)}
+.future-switch fieldset{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:0;margin:0;border:0;padding:0}
+.future-switch legend{grid-column:1/-1;margin-bottom:.8rem}
+.future-switch input{position:absolute;opacity:0;width:1px;height:1px}
+.future-switch label{padding:1rem;border:1px solid var(--line);text-align:center;font-weight:650;cursor:pointer;transition:background .25s,color .25s}
+.future-switch input:focus-visible+label{outline:2px solid var(--cyan);outline-offset:2px}
+.future-switch input:checked+label{background:var(--deep);color:var(--hope);border-bottom-color:transparent}
+.future-switch input[id$=-p]:checked+label{color:var(--gold)}
+.future-panel{display:none;grid-column:1/-1;border:1px solid var(--line);border-top:0;padding:1.5rem;animation:panel .5s ease both}
+.future-panel h3{font:700 1.6rem 'Space Grotesk'}
+.future-switch input[id$=-p]:checked~.future-preoccupant,.future-switch input[id$=-r]:checked~.future-resilient{display:block}
+.future-preoccupant{background:linear-gradient(135deg,rgba(248,113,113,.06),transparent 60%)}
+.future-resilient{background:linear-gradient(135deg,rgba(80,201,154,.08),transparent 60%)}
+@keyframes panel{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ---------- Terre 2046 : globe PHP ---------- */
+.globe-section{align-items:start}
+.globe-stage{position:relative}
+.globe-svg{display:block;width:100%;height:auto;max-width:560px;margin:auto;overflow:visible}
+.globe-sea{stroke:none}
+.globe-grid path{fill:none;stroke:rgba(84,230,231,.16);stroke-width:.7}
+.globe-land path{fill:rgba(80,201,154,.22);stroke:rgba(80,201,154,.65);stroke-width:.6;stroke-linejoin:round}
+.era-2046 .globe-land path{fill:rgba(84,230,231,.18);stroke:rgba(84,230,231,.6)}
+.globe-limb{fill:none;stroke:rgba(84,230,231,.6);stroke-width:1.2}
+.globe-scan{fill:none;stroke:var(--cyan);stroke-width:2;stroke-dasharray:60 1320;transform-origin:center;transform-box:fill-box;animation:spin 8s linear infinite;opacity:.7}
+.globe-marker circle{fill:var(--gold);stroke:var(--void);stroke-width:1.5}
+.globe-marker.mk-fiction circle{fill:var(--hope)}
+.globe-marker .pulse{fill:none;stroke:var(--gold);transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out infinite;animation-delay:var(--d)}
+.globe-marker.mk-fiction .pulse{stroke:var(--hope)}
+.globe-marker:hover circle,.globe-marker:focus circle{fill:var(--ink)}
+.globe-marker:focus{outline:none}
+.globe-marker:focus-visible circle:first-of-type{stroke:var(--cyan);stroke-width:3}
+@keyframes ping{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.4);opacity:0}}
+.globe-legend{display:flex;justify-content:center;gap:1.5rem;font-size:.8rem}
+.mk-history{color:var(--gold)}.mk-fiction{color:var(--hope)}
+.era-switch{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-bottom:1rem}
+.era-switch a{display:grid;padding:.8rem;border:1px solid var(--line);transition:border-color .2s}
+.era-switch a small{color:var(--mist);font-size:.78rem}
+.era-switch a[aria-current]{border-color:var(--gold);background:rgba(233,199,123,.08)}
+.era-2046 .era-switch a[aria-current]{border-color:var(--hope);background:rgba(80,201,154,.08)}
+.region-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.5rem}
+.region-tabs a{padding:.55rem .8rem;border:1px solid var(--line);font:12px 'IBM Plex Mono';text-transform:uppercase}
+.region-tabs a[aria-current]{border-color:var(--cyan);color:var(--cyan);background:rgba(84,230,231,.08)}
+.lens h2{font:700 1.8rem 'Space Grotesk'}
+.lens h2 span{color:var(--mist);font-size:1rem}
+.constats{display:grid;gap:1rem;margin:0 0 1.5rem;padding:0;list-style:none}
+.constats li{padding:1rem;border:1px solid var(--line);animation:panel .5s ease both}
+.constat-scenario{border-style:dashed!important;border-color:rgba(80,201,154,.45)!important}
+.constats p{margin:.6rem 0 0}
+.constats a{text-decoration:underline;text-underline-offset:3px}
+.region-archives{margin:0;padding:0;list-style:none;display:grid;gap:.4rem}
+.region-archives span,.continent-groups li span{color:var(--gold);font:.8rem 'IBM Plex Mono'}
+.continent-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem;margin-top:2rem}
+.continent-groups h3{font:700 1.2rem 'Space Grotesk';border-bottom:1px solid var(--line);padding-bottom:.4rem}
+.continent-groups h3 small{color:var(--mist);font:400 .8rem Inter}
+.continent-groups ul{margin:0;padding:0;list-style:none;display:grid;gap:.5rem}
+.continent-groups li small{display:block;color:var(--mist)}
+.earth-list .catalogue-filters{margin:1.5rem 0}
+
+/* ---------- Formulaires : capsule, bâtisseurs, administration ---------- */
+.field-error{margin:0;color:#fca5a5;font-size:.85rem}
+[aria-invalid=true]{border-color:var(--anomaly)!important}
+.capsule-form .check{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink);text-transform:none;letter-spacing:0;font-size:.95rem}
+.capsule-form .check input{width:auto;accent-color:var(--gold)}
+.capsule-form .button{justify-self:start}
+.hp{position:absolute!important;left:-10000px;width:1px;height:1px;overflow:hidden}
+.builder-form{margin-top:5rem;padding-top:3rem;border-top:1px solid var(--line);scroll-margin-top:80px}
+.builder-form h2{font:700 2.3rem 'Space Grotesk'}
+.builder-grid article{transition:transform .3s,border-color .3s}
+.builder-grid article:hover{transform:translateY(-4px)}
+.privacy-box{margin-top:4rem;padding:2rem;border:1px solid var(--line)}
+.privacy-box h2{font:700 1.6rem 'Space Grotesk'}
+.privacy-box p{color:var(--mist);max-width:760px}
+.stamp-grid a .stamp{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.stamp-grid a:hover .stamp{transform:rotate(-4deg) scale(1.03)}
+@media (prefers-reduced-motion:no-preference){.stamp.complete{animation:stamp .6s cubic-bezier(.2,1.4,.4,1) both;animation-delay:calc(var(--i,0) * 80ms)}}
+@keyframes stamp{from{transform:scale(1.6) rotate(-12deg);opacity:0}to{transform:none;opacity:1}}
+.admin-login{grid-template-columns:minmax(0,420px)}
+.admin-logout{margin-bottom:2rem}
+.admin-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;margin:2rem 0;border:1px solid var(--line);background:var(--line)}
+.admin-stats div{display:grid;padding:1.2rem;background:var(--void)}
+.admin-stats strong{font:700 2.2rem 'Space Grotesk';color:var(--gold)}
+.admin-stats span{color:var(--mist);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+.admin h2{font:700 1.8rem 'Space Grotesk';margin-top:2.5rem}
+.moderation-item{margin:1rem 0;padding:1.2rem;border:1px solid var(--line)}
+.moderation-item h3 small{color:var(--mist);font:400 .8rem 'IBM Plex Mono'}
+.moderation-item blockquote{margin:.8rem 0;color:var(--gold)}
+
+/* ---------- Final ---------- */
+.final-complete .final-portal .portal-core{animation:breathe 3s ease-in-out infinite;box-shadow:0 0 120px rgba(233,199,123,.55)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1023px){
+  .lab-reading,.nouakchott-mission form{grid-template-columns:1fr}
+  .nk-budget{position:static}
+}
+@media (max-width:767px){
+  .future-switch fieldset{grid-template-columns:1fr}
+  .future-switch label{border-bottom:1px solid var(--line)}
+  .era-switch{grid-template-columns:1fr}
+  .nk-theme>header{flex-direction:column;gap:.5rem}
+  .nk-num{font-size:2.6rem}
+  .fragment-text{line-height:1.9}
+  .fragment-text .blank{display:flex;margin:.4rem 0}
+  .fragment-text select{width:100%}
+  .match-list label b{flex-basis:100%}
+  .site-footer{font-size:.8rem}
+}
+
+/* ---------- Mouvement réduit : tout s'arrête, rien ne disparaît ---------- */
+@media (prefers-reduced-motion:reduce){
+  .notice{animation:none}
+  .warp,.restore-burst,.globe-scan,.glitch:before,.glitch:after,.exhibit-year.damaged:after{display:none}
+  .globe-marker .pulse{display:none}
+  .gauge i,.portal-arc{animation:none}
+}
+
+/* ---------- Impression ---------- */
+@media print{
+  .site-header,.ambient,.site-footer nav,.challenge-form,.danger-confirm,.notice,.offline-banner{display:none!important}
+  body{background:#fff;color:#000}
+}

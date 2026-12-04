@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.tmp-reference/
+storage/*
+!storage/.gitignore
+!storage/.htaccess
+*.log
+*.tar.gz
+node_modules/
+*.sqlite
+*.sqlite-*
+.DS_Store

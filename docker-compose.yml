@@ -1,0 +1,42 @@
+# Développement local : PHP 8.4 + Apache et PostgreSQL 17 (aucune donnée de production).
+# Lancement : docker compose up --build   puis   http://localhost:8080
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8080:80"
+    environment:
+      APP_ENV: local
+      APP_DEBUG: "0"
+      APP_URL: http://localhost:8080
+      DATABASE_URL: postgresql://chronos:chronos-local@db:5432/chronos?sslmode=disable
+      ADMIN_PASSWORD_HASH: ${ADMIN_PASSWORD_HASH:-}
+    volumes:
+      - ./app:/var/www/html/app:ro
+      - ./config:/var/www/html/config:ro
+      - ./public:/var/www/html/public:ro
+      - ./database:/var/www/html/database:ro
+      - ./bin:/var/www/html/bin:ro
+      - ./tests:/var/www/html/tests:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: chronos
+      POSTGRES_USER: chronos
+      POSTGRES_PASSWORD: chronos-local
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U chronos -d chronos"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pgdata:

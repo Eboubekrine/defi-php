@@ -1,0 +1,57 @@
+{
+  "checks": [
+    {
+      "ok": true,
+      "label": "Identifiants visiteurs aléatoires et distincts"
+    },
+    {
+      "ok": true,
+      "label": "Progression persistée pour le visiteur A"
+    },
+    {
+      "ok": true,
+      "label": "Progression isolée pour le visiteur B"
+    },
+    {
+      "ok": true,
+      "label": "Progression retrouvée dans une nouvelle visite navigateur"
+    },
+    {
+      "ok": true,
+      "label": "Soumission sans jeton CSRF refusée en 403"
+    },
+    {
+      "ok": true,
+      "label": "Données capsule invalides traitées sans erreur serveur"
+    },
+    {
+      "ok": true,
+      "label": "Capsule invalide non enregistrée"
+    },
+    {
+      "ok": true,
+      "label": "Contenu capsule XSS rendu uniquement comme texte"
+    },
+    {
+      "ok": true,
+      "label": "Texte hostile conservé sans exécution"
+    },
+    {
+      "ok": true,
+      "label": "Limitation des soumissions répétées active"
+    },
+    {
+      "ok": true,
+      "label": "Suppression complète visible immédiatement"
+    },
+    {
+      "ok": true,
+      "label": "Identifiant anonyme renouvelé après suppression"
+    },
+    {
+      "ok": true,
+      "label": "Ancien identifiant supprimé impossible à rejouer"
+    }
+  ],
+  "failures": []
+}
